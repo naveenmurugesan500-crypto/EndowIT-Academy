@@ -53,103 +53,105 @@ export default function BlogPostPage({ params }: BlogPageProps) {
 
   return (
     <ClientShell>
-      <article className="pt-28 pb-20 bg-white dark:bg-navy-950 min-h-screen">
+      <article className="pt-28 pb-20 bg-[#E5E8CE] min-h-screen">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-2 text-xs font-bold text-brand-600 hover:underline mb-8"
+            className="inline-flex items-center gap-2 text-xs font-bold text-sage-700 hover:underline mb-8"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>Back to All Articles</span>
           </Link>
 
-          {/* Header */}
-          <div className="space-y-4 pb-8 border-b border-slate-200 dark:border-slate-800">
-            <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
-              <span className="font-bold px-3 py-1 rounded-full bg-brand-50 dark:bg-brand-950 text-brand-600 dark:text-brand-300">
-                {blog.category}
-              </span>
-              <span className="flex items-center gap-1">
-                <Calendar className="w-3.5 h-3.5" />
-                {blog.publishedAt}
-              </span>
-              <span>•</span>
-              <span className="flex items-center gap-1">
-                <Clock className="w-3.5 h-3.5" />
-                {blog.readTime}
-              </span>
-            </div>
-
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 dark:text-white leading-tight">
-              {blog.title}
-            </h1>
-
-            <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 italic">
-              {blog.excerpt}
-            </p>
-
-            <div className="flex items-center gap-3 pt-2">
-              <div className="w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-sm">
-                {blog.author[0]}
-              </div>
-              <div>
-                <p className="text-xs font-bold text-slate-900 dark:text-white">
-                  {blog.author}
-                </p>
-                <span className="text-[11px] text-slate-400">
-                  EndowIT Academy Technical Research
+          <div className="p-6 sm:p-10 rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-lg">
+            {/* Header */}
+            <div className="space-y-4 pb-8 border-b border-sage-200">
+              <div className="flex flex-wrap items-center gap-2 text-xs text-slate-600">
+                <span className="font-bold px-3 py-1 rounded-full bg-[#E5E8CE] text-sage-800 border border-sage-300">
+                  {blog.category}
+                </span>
+                <span className="flex items-center gap-1">
+                  <Calendar className="w-3.5 h-3.5 text-sage-600" />
+                  {blog.publishedAt}
+                </span>
+                <span>•</span>
+                <span className="flex items-center gap-1">
+                  <Clock className="w-3.5 h-3.5 text-sage-600" />
+                  {blog.readTime}
                 </span>
               </div>
+
+              <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 leading-tight">
+                {blog.title}
+              </h1>
+
+              <p className="text-base sm:text-lg text-slate-700 italic">
+                {blog.excerpt}
+              </p>
+
+              <div className="flex items-center gap-3 pt-2">
+                <div className="w-10 h-10 rounded-full bg-sage-600 text-white flex items-center justify-center font-bold text-sm">
+                  {blog.author[0]}
+                </div>
+                <div>
+                  <p className="text-xs font-bold text-slate-900">
+                    {blog.author}
+                  </p>
+                  <span className="text-[11px] text-slate-600">
+                    EndowIT Academy Technical Research
+                  </span>
+                </div>
+              </div>
             </div>
-          </div>
 
-          {/* Content */}
-          <div className="py-10 prose prose-slate dark:prose-invert max-w-none text-sm sm:text-base leading-relaxed space-y-6">
-            {blog.content.split("\n\n").map((para, index) => {
-              if (para.startsWith("### ")) {
+            {/* Content */}
+            <div className="py-10 prose max-w-none text-sm sm:text-base leading-relaxed space-y-6">
+              {blog.content.split("\n\n").map((para, index) => {
+                if (para.startsWith("### ")) {
+                  return (
+                    <h3
+                      key={index}
+                      className="text-xl sm:text-2xl font-bold text-slate-900 mt-8 mb-3"
+                    >
+                      {para.replace("### ", "")}
+                    </h3>
+                  );
+                }
                 return (
-                  <h3
-                    key={index}
-                    className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-8 mb-3"
-                  >
-                    {para.replace("### ", "")}
-                  </h3>
+                  <p key={index} className="text-slate-800">
+                    {para}
+                  </p>
                 );
-              }
-              return (
-                <p key={index} className="text-slate-700 dark:text-slate-300">
-                  {para}
-                </p>
-              );
-            })}
-          </div>
+              })}
+            </div>
 
-          {/* Tags */}
-          <div className="pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-wrap gap-2 items-center">
-            <span className="text-xs font-bold text-slate-400 mr-2">Tags:</span>
-            {blog.tags.map((tag) => (
-              <span
-                key={tag}
-                className="text-xs font-semibold px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300"
-              >
-                #{tag}
-              </span>
-            ))}
+            {/* Tags */}
+            <div className="pt-8 border-t border-sage-200 flex flex-wrap gap-2 items-center">
+              <span className="text-xs font-bold text-slate-600 mr-2">Tags:</span>
+              {blog.tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="text-xs font-semibold px-3 py-1 rounded-full bg-[#E5E8CE] text-slate-800 border border-sage-300"
+                >
+                  #{tag}
+                </span>
+              ))}
+            </div>
           </div>
 
           {/* CTA Box */}
-          <div className="mt-12 p-8 rounded-3xl bg-gradient-to-br from-slate-100/90 via-blue-50/80 to-indigo-50/60 border border-slate-200/90 text-slate-900 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-md">
+          <div className="mt-12 p-8 rounded-3xl bg-gradient-to-r from-[#465F44] via-[#5B7758] to-[#789575] border border-sage-600 text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl">
             <div className="space-y-1 text-center sm:text-left">
-              <h4 className="text-xl font-bold text-slate-900">
+              <h4 className="text-xl font-bold text-white">
                 Want to Master These Skills Hands-on?
               </h4>
-              <p className="text-xs text-slate-600">
+              <p className="text-xs text-[#E5E8CE]">
                 Book a free demo session with our senior industry mentors today.
               </p>
             </div>
             <Link
               href="/contact"
-              className="px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs shadow-md transition-colors shrink-0"
+              className="px-6 py-3 rounded-xl bg-[#E5E8CE] hover:bg-[#FAFBF4] text-[#212E20] font-bold text-xs shadow-md transition-colors shrink-0"
             >
               Book Free Demo Session
             </Link>

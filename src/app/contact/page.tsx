@@ -71,21 +71,21 @@ export default function ContactPage() {
 
   return (
     <ClientShell>
-      <div className="pt-24 pb-20 bg-slate-50 dark:bg-navy-950">
+      <div className="pt-24 pb-20 bg-[#E5E8CE]">
         {/* Banner */}
-        <div className="bg-gradient-to-b from-slate-100/90 via-blue-50/70 to-indigo-50/40 text-slate-900 py-16 sm:py-20 text-center border-b border-slate-200/90 relative overflow-hidden">
-          <div className="absolute top-0 right-1/4 w-96 h-96 bg-brand-200/20 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-cyan-200/20 rounded-full blur-3xl pointer-events-none" />
+        <div className="bg-gradient-to-b from-[#E5E8CE] via-[#ECEFD8] to-[#E5E8CE] text-slate-900 py-16 sm:py-20 text-center border-b border-sage-300 relative overflow-hidden">
+          <div className="absolute top-0 right-1/4 w-96 h-96 bg-[#789575]/20 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-sage-400/20 rounded-full blur-3xl pointer-events-none" />
 
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 relative z-10">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200 text-xs font-bold">
-              <Sparkles className="w-4 h-4 text-brand-600" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F6F7EE] text-sage-800 border border-sage-300 text-xs font-bold shadow-xs">
+              <Sparkles className="w-4 h-4 text-sage-600" />
               <span>We Are Here to Help Your Tech Career</span>
             </div>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
-              Contact <span className="bg-gradient-to-r from-brand-700 via-blue-600 to-cyan-600 bg-clip-text text-transparent">EndowIT Academy</span> · Software Training Institute in Chennai
+              Contact <span className="bg-gradient-to-r from-[#344832] via-[#5B7758] to-[#789575] bg-clip-text text-transparent">EndowIT Academy</span> · Software Training Institute in Chennai
             </h1>
-            <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto">
+            <p className="text-base sm:text-lg text-slate-700 max-w-2xl mx-auto">
               Have questions about digital marketing courses near you, full stack developer course fees, data analyst classes, or scheduling a free demo session at our Chennai tech lab? Reach out to our admissions team anytime.
             </p>
           </div>
@@ -95,18 +95,18 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             {/* Left: Contact Info & Map */}
             <div className="lg:col-span-5 space-y-8">
-              <div className="p-8 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-xl space-y-6">
-                <h3 className="text-xl font-bold text-slate-900 dark:text-white">
+              <div className="p-8 rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-xl space-y-6">
+                <h3 className="text-xl font-bold text-slate-900">
                   Campus Address & Direct Lines
                 </h3>
 
-                <ul className="space-y-4 text-sm text-slate-600 dark:text-slate-300">
+                <ul className="space-y-4 text-sm text-slate-700">
                   <li className="flex items-start gap-3">
-                    <div className="p-2.5 rounded-xl bg-brand-50 dark:bg-brand-950 text-brand-600 shrink-0">
+                    <div className="p-2.5 rounded-xl bg-[#E5E8CE] text-sage-700 shrink-0">
                       <MapPin className="w-5 h-5" />
                     </div>
                     <div>
-                      <strong className="block text-slate-900 dark:text-white font-semibold">
+                      <strong className="block text-slate-900 font-semibold">
                         Chennai Campus
                       </strong>
                       <span>
@@ -116,16 +116,16 @@ export default function ContactPage() {
                   </li>
 
                   <li className="flex items-center gap-3">
-                    <div className="p-2.5 rounded-xl bg-brand-50 dark:bg-brand-950 text-brand-600 shrink-0">
+                    <div className="p-2.5 rounded-xl bg-[#E5E8CE] text-sage-700 shrink-0">
                       <Phone className="w-5 h-5" />
                     </div>
                     <div>
-                      <strong className="block text-slate-900 dark:text-white font-semibold">
+                      <strong className="block text-slate-900 font-semibold">
                         Phone Admissions
                       </strong>
                       <a
                         href="tel:+916379427852"
-                        className="text-brand-600 font-bold hover:underline"
+                        className="text-sage-700 font-bold hover:underline"
                       >
                         +91 63794 27852
                       </a>
@@ -133,16 +133,16 @@ export default function ContactPage() {
                   </li>
 
                   <li className="flex items-center gap-3">
-                    <div className="p-2.5 rounded-xl bg-brand-50 dark:bg-brand-950 text-brand-600 shrink-0">
+                    <div className="p-2.5 rounded-xl bg-[#E5E8CE] text-sage-700 shrink-0">
                       <Mail className="w-5 h-5" />
                     </div>
                     <div>
-                      <strong className="block text-slate-900 dark:text-white font-semibold">
+                      <strong className="block text-slate-900 font-semibold">
                         Email Support
                       </strong>
                       <a
                         href="mailto:admissions@endowitacademy.com"
-                        className="text-brand-600 hover:underline"
+                        className="text-sage-700 hover:underline"
                       >
                         admissions@endowitacademy.com
                       </a>
@@ -150,11 +150,11 @@ export default function ContactPage() {
                   </li>
 
                   <li className="flex items-center gap-3">
-                    <div className="p-2.5 rounded-xl bg-brand-50 dark:bg-brand-950 text-brand-600 shrink-0">
+                    <div className="p-2.5 rounded-xl bg-[#E5E8CE] text-sage-700 shrink-0">
                       <Clock className="w-5 h-5" />
                     </div>
                     <div>
-                      <strong className="block text-slate-900 dark:text-white font-semibold">
+                      <strong className="block text-slate-900 font-semibold">
                         Working Hours
                       </strong>
                       <span>Monday – Sunday: 8:00 AM – 8:30 PM</span>
@@ -167,7 +167,7 @@ export default function ContactPage() {
                     href="https://wa.me/916379427852"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20 transition-all"
+                    className="w-full py-3 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-lg shadow-sage-900/15 transition-all"
                   >
                     <MessageSquare className="w-4 h-4 fill-white" />
                     <span>Instant Chat on WhatsApp</span>
@@ -176,7 +176,7 @@ export default function ContactPage() {
               </div>
 
               {/* Campus Directions / Map Placeholder */}
-              <div className="rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 shadow-md">
+              <div className="rounded-3xl overflow-hidden border border-sage-300 shadow-md">
                 <iframe
                   title="EndowIT Academy Location"
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.8931557076127!2d80.2173!3d12.9772!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d8b8e0e683b%3A0xb36341498ecaeec9!2sVelachery%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000"
@@ -191,15 +191,15 @@ export default function ContactPage() {
 
             {/* Right: Inquiries Form */}
             <div className="lg:col-span-7">
-              <div className="p-8 sm:p-10 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-xl space-y-6">
+              <div className="p-8 sm:p-10 rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-xl space-y-6">
                 <div>
-                  <span className="text-xs font-bold text-brand-600 uppercase tracking-wider">
+                  <span className="text-xs font-bold text-sage-700 uppercase tracking-wider">
                     Send Us a Message
                   </span>
-                  <h3 className="text-2xl font-bold text-slate-900 dark:text-white mt-1">
+                  <h3 className="text-2xl font-bold text-slate-900 mt-1">
                     Book Free Counseling & Request Fee Structure
                   </h3>
-                  <p className="text-xs sm:text-sm text-slate-500 mt-1">
+                  <p className="text-xs sm:text-sm text-slate-600 mt-1">
                     Fill out the form below. Our career mentor will contact you within 30 minutes.
                   </p>
                 </div>
@@ -211,12 +211,12 @@ export default function ContactPage() {
                 )}
 
                 {submitted ? (
-                  <div className="p-8 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-4">
-                    <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto" />
+                  <div className="p-8 rounded-2xl bg-[#E5E8CE] border border-sage-400 text-center space-y-4">
+                    <CheckCircle2 className="w-12 h-12 text-sage-700 mx-auto" />
                     <h4 className="text-xl font-bold text-slate-900">
                       Message Sent Successfully!
                     </h4>
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                       Thank you for contacting EndowIT Academy. Our admissions team has received your message and will call you at <strong>{phone}</strong> shortly.
                     </p>
                     <div className="pt-2">
@@ -224,7 +224,7 @@ export default function ContactPage() {
                         href={`https://wa.me/916379427852?text=Hi%20EndowIT%20Academy,%20I%20just%20sent%20a%20message%20on%20your%20website%20regarding%20${encodeURIComponent(course)}.%20My%20name%20is%20${encodeURIComponent(name)}.`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-md shadow-emerald-500/20"
+                        className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-sage-600 hover:bg-sage-700 text-white font-bold text-xs shadow-md"
                       >
                         <span>Chat on WhatsApp Directly</span>
                       </a>
@@ -234,7 +234,7 @@ export default function ContactPage() {
                   <form onSubmit={handleSubmit} className="space-y-4">
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                        <label className="block text-xs font-bold text-slate-800 mb-1">
                           Full Name *
                         </label>
                         <input
@@ -243,12 +243,12 @@ export default function ContactPage() {
                           value={name}
                           onChange={(e) => setName(e.target.value)}
                           placeholder="Your Name"
-                          className="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-950 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"
+                          className="w-full px-4 py-2.5 rounded-xl border border-sage-300 bg-[#F6F7EE] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-sage-500"
                         />
                       </div>
 
                       <div>
-                        <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                        <label className="block text-xs font-bold text-slate-800 mb-1">
                           Phone Number (WhatsApp) *
                         </label>
                         <input
@@ -257,14 +257,14 @@ export default function ContactPage() {
                           value={phone}
                           onChange={(e) => setPhone(e.target.value)}
                           placeholder="+91 63794 27852"
-                          className="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-950 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"
+                          className="w-full px-4 py-2.5 rounded-xl border border-sage-300 bg-[#F6F7EE] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-sage-500"
                         />
                       </div>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                       <div>
-                        <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                        <label className="block text-xs font-bold text-slate-800 mb-1">
                           Email Address
                         </label>
                         <input
@@ -272,18 +272,18 @@ export default function ContactPage() {
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
                           placeholder="you@email.com"
-                          className="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-950 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"
+                          className="w-full px-4 py-2.5 rounded-xl border border-sage-300 bg-[#F6F7EE] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-sage-500"
                         />
                       </div>
 
                       <div>
-                        <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                        <label className="block text-xs font-bold text-slate-800 mb-1">
                           Course Interested
                         </label>
                         <select
                           value={course}
                           onChange={(e) => setCourse(e.target.value)}
-                          className="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-950 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"
+                          className="w-full px-4 py-2.5 rounded-xl border border-sage-300 bg-[#F6F7EE] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-sage-500"
                         >
                           <option value="Full Stack Web Development">Full Stack Web Development</option>
                           <option value="Data Science & Artificial Intelligence">Data Science & AI</option>
@@ -296,7 +296,7 @@ export default function ContactPage() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 dark:text-slate-300 mb-1">
+                      <label className="block text-xs font-bold text-slate-800 mb-1">
                         Any Questions or Specific Requirements?
                       </label>
                       <textarea
@@ -304,14 +304,14 @@ export default function ContactPage() {
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}
                         placeholder="Tell us about your educational background, preferred batch timing (Weekend/Weekday), or learning goals..."
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-navy-950 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"
+                        className="w-full px-4 py-2.5 rounded-xl border border-sage-300 bg-[#F6F7EE] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-sage-500"
                       />
                     </div>
 
                     <button
                       type="submit"
                       disabled={loading}
-                      className="w-full py-3.5 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-brand-700 via-brand-600 to-accent-cyan shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40 hover:scale-[1.01] transition-all flex items-center justify-center gap-2"
+                      className="w-full py-3.5 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-[#465F44] via-[#5B7758] to-[#789575] shadow-lg shadow-sage-900/15 hover:scale-[1.01] transition-all flex items-center justify-center gap-2"
                     >
                       {loading ? (
                         <>

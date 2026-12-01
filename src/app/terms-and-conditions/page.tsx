@@ -8,12 +8,12 @@ import Link from "next/link";
 export default function TermsAndConditionsPage() {
   return (
     <ClientShell>
-      <div className="pt-28 pb-20 bg-slate-50 dark:bg-navy-950 min-h-screen text-slate-900 dark:text-white">
+      <div className="pt-28 pb-20 bg-[#E5E8CE] min-h-screen text-slate-900">
         {/* Header */}
-        <div className="bg-gradient-to-b from-slate-100/90 via-blue-50/70 to-indigo-50/40 text-slate-900 py-14 text-center border-b border-slate-200/90 relative overflow-hidden">
+        <div className="bg-gradient-to-b from-[#E5E8CE] via-[#ECEFD8] to-[#E5E8CE] text-slate-900 py-14 text-center border-b border-sage-300 relative overflow-hidden">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3 relative z-10">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200 text-xs font-semibold">
-              <Scale className="w-4 h-4 text-emerald-600" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F6F7EE] text-sage-800 border border-sage-300 text-xs font-semibold">
+              <Scale className="w-4 h-4 text-sage-600" />
               <span>Transparent & Fair Academy Guidelines</span>
             </div>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
@@ -27,16 +27,16 @@ export default function TermsAndConditionsPage() {
 
         {/* Content Container */}
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
-          <div className="p-8 sm:p-12 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-md space-y-8 text-sm sm:text-base leading-relaxed text-slate-700 dark:text-slate-300">
+          <div className="p-8 sm:p-12 rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-md space-y-8 text-sm sm:text-base leading-relaxed text-slate-800">
             
             <section className="space-y-3">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <FileText className="w-5 h-5 text-brand-600" />
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2">
+                <FileText className="w-5 h-5 text-sage-600" />
                 1. Acceptance of Terms
               </h2>
               <p>
                 By accessing our website (
-                <Link href="/" className="text-brand-600 font-semibold underline">
+                <Link href="/" className="text-sage-700 font-semibold underline">
                   endowitacademy.com
                 </Link>
                 ), registering for a demo class, or enrolling in any course at <strong>EndowIT Academy</strong>, you agree to comply with and be bound by the following terms and conditions of use.
@@ -44,8 +44,8 @@ export default function TermsAndConditionsPage() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <CheckCircle2 className="w-5 h-5 text-brand-600" />
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2">
+                <CheckCircle2 className="w-5 h-5 text-sage-600" />
                 2. Course Enrollment & Batch Allocation
               </h2>
               <ul className="list-disc pl-5 space-y-2">
@@ -62,8 +62,8 @@ export default function TermsAndConditionsPage() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <Scale className="w-5 h-5 text-brand-600" />
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2">
+                <Scale className="w-5 h-5 text-sage-600" />
                 3. Fees, Grand Opening Offer & Split Payments
               </h2>
               <ul className="list-disc pl-5 space-y-2">
@@ -83,8 +83,8 @@ export default function TermsAndConditionsPage() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                <Award className="w-5 h-5 text-emerald-600" />
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2">
+                <Award className="w-5 h-5 text-sage-600" />
                 4. Practical Internship & Certification Criteria
               </h2>
               <p>
@@ -98,7 +98,7 @@ export default function TermsAndConditionsPage() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
                 5. Placement Assistance & Career Support
               </h2>
               <p>
@@ -107,7 +107,7 @@ export default function TermsAndConditionsPage() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
                 6. Code of Conduct & Academic Integrity
               </h2>
               <p>
@@ -115,23 +115,23 @@ export default function TermsAndConditionsPage() {
               </p>
             </section>
 
-            <section className="space-y-3 pt-4 border-t border-slate-100 dark:border-slate-800">
-              <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
+            <section className="space-y-3 pt-4 border-t border-sage-200">
+              <h2 className="text-xl sm:text-2xl font-bold text-slate-900">
                 7. Inquiries & Academy Support
               </h2>
               <p>
                 For questions regarding these terms, enrollment verification, or billing receipts, reach out to our administration:
               </p>
-              <div className="p-4 rounded-2xl bg-slate-50 dark:bg-navy-950 border border-slate-200 dark:border-slate-800 space-y-2 text-xs sm:text-sm">
-                <div className="flex items-center gap-2 text-slate-800 dark:text-slate-200">
-                  <Mail className="w-4 h-4 text-brand-600" />
+              <div className="p-4 rounded-2xl bg-[#E5E8CE]/60 border border-sage-300 space-y-2 text-xs sm:text-sm">
+                <div className="flex items-center gap-2 text-slate-900">
+                  <Mail className="w-4 h-4 text-sage-700" />
                   <span>Email: <strong>naveenmurugesan500@gmail.com</strong></span>
                 </div>
-                <div className="flex items-center gap-2 text-slate-800 dark:text-slate-200">
-                  <Phone className="w-4 h-4 text-brand-600" />
+                <div className="flex items-center gap-2 text-slate-900">
+                  <Phone className="w-4 h-4 text-sage-700" />
                   <span>Direct Desk: <strong>+91 63794 27852</strong></span>
                 </div>
-                <div className="text-slate-600 dark:text-slate-400">
+                <div className="text-slate-700">
                   Campus Address: XXXXXX, XXXXXX, Chennai, Tamil Nadu - XXXXXX
                 </div>
               </div>

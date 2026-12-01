@@ -168,25 +168,25 @@ export default function IssueCertificateModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-navy-950/75 backdrop-blur-sm animate-fade-in">
-      <div className="relative w-full max-w-2xl bg-white dark:bg-navy-900 rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 max-h-[92vh] overflow-y-auto">
+      <div className="relative w-full max-w-2xl bg-[#F6F7EE] rounded-3xl shadow-2xl border border-sage-300 p-6 sm:p-8 max-h-[92vh] overflow-y-auto">
         {/* Header */}
-        <div className="flex items-center justify-between pb-4 border-b border-slate-100 dark:border-slate-800">
+        <div className="flex items-center justify-between pb-4 border-b border-sage-200">
           <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800 flex items-center justify-center text-emerald-600">
+            <div className="w-9 h-9 rounded-xl bg-[#E5E8CE] border border-sage-300 flex items-center justify-center text-sage-700">
               <Award className="w-5 h-5" />
             </div>
             <div>
-              <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+              <h3 className="text-base sm:text-lg font-bold text-slate-900">
                 Issue & Register Student Certificate
               </h3>
-              <p className="text-xs text-slate-500">
+              <p className="text-xs text-slate-600">
                 Instantly generates a verifiable credential with QR code validation.
               </p>
             </div>
           </div>
           <button
             onClick={handleReset}
-            className="p-2 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+            className="p-2 rounded-xl text-slate-500 hover:text-slate-900 hover:bg-[#E5E8CE] transition-colors"
           >
             <X className="w-5 h-5" />
           </button>
@@ -195,29 +195,29 @@ export default function IssueCertificateModal({
         {/* Success View */}
         {createdCert ? (
           <div className="py-6 space-y-5 text-center">
-            <div className="w-16 h-16 mx-auto rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shadow-lg shadow-emerald-500/15">
+            <div className="w-16 h-16 mx-auto rounded-full bg-[#E5E8CE] text-sage-700 flex items-center justify-center shadow-lg border border-sage-300">
               <CheckCircle2 className="w-10 h-10" />
             </div>
 
             <div className="space-y-1.5">
-              <span className="text-xs font-bold text-emerald-600 uppercase tracking-wider bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+              <span className="text-xs font-bold text-sage-800 uppercase tracking-wider bg-[#E5E8CE] px-3 py-1 rounded-full border border-sage-300">
                 Successfully Registered in Official Registry
               </span>
-              <h4 className="text-2xl font-black text-slate-900 dark:text-white pt-2">
+              <h4 className="text-2xl font-black text-slate-900 pt-2">
                 {createdCert.studentName}
               </h4>
-              <p className="text-xs text-slate-600 dark:text-slate-300">
+              <p className="text-xs text-slate-600">
                 {createdCert.courseName} · <strong>{createdCert.type}</strong>
               </p>
             </div>
 
             {/* Credential ID Card */}
-            <div className="p-4 rounded-2xl bg-slate-50 dark:bg-navy-950 border border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-left">
+            <div className="p-4 rounded-2xl bg-[#E5E8CE]/75 border border-sage-300 flex flex-col sm:flex-row items-center justify-between gap-3 text-left">
               <div>
-                <span className="text-[11px] font-semibold text-slate-400 block">
+                <span className="text-[11px] font-semibold text-slate-600 block">
                   Official Verification ID:
                 </span>
-                <span className="font-mono text-base font-black text-brand-700 dark:text-brand-400">
+                <span className="font-mono text-base font-black text-sage-800">
                   {createdCert.certificateNumber}
                 </span>
               </div>
@@ -225,16 +225,16 @@ export default function IssueCertificateModal({
               <div className="flex items-center gap-2">
                 <button
                   onClick={copyVerifyUrl}
-                  className="px-3.5 py-2 rounded-xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-100 flex items-center gap-1.5 transition-colors"
+                  className="px-3.5 py-2 rounded-xl bg-[#FAFBF5] border border-sage-300 text-xs font-bold text-slate-800 hover:bg-[#E5E8CE] flex items-center gap-1.5 transition-colors"
                 >
-                  {copied ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
+                  {copied ? <Check className="w-3.5 h-3.5 text-sage-600" /> : <Copy className="w-3.5 h-3.5" />}
                   <span>{copied ? "Copied!" : "Copy Link"}</span>
                 </button>
 
                 <Link
                   href={`/verify?id=${encodeURIComponent(createdCert.certificateNumber)}`}
                   onClick={handleReset}
-                  className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-md shadow-emerald-500/20 flex items-center gap-1.5 transition-all"
+                  className="px-4 py-2 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-bold shadow-md flex items-center gap-1.5 transition-all"
                 >
                   <ExternalLink className="w-3.5 h-3.5" />
                   <span>Verify Live Now</span>
@@ -246,14 +246,14 @@ export default function IssueCertificateModal({
               <button
                 type="button"
                 onClick={() => setCreatedCert(null)}
-                className="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-50 transition-colors"
+                className="px-5 py-2.5 rounded-xl border border-sage-300 text-xs font-bold text-slate-800 hover:bg-[#E5E8CE] transition-colors"
               >
                 + Issue Another Certificate
               </button>
               <button
                 type="button"
                 onClick={handleReset}
-                className="px-6 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition-colors"
+                className="px-6 py-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-bold transition-colors"
               >
                 Done
               </button>
@@ -264,7 +264,7 @@ export default function IssueCertificateModal({
           <form onSubmit={handleSubmit} className="space-y-4 pt-4 text-xs">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1">
+                <label className="block font-bold text-slate-800 mb-1">
                   Student Full Name *
                 </label>
                 <input
@@ -273,18 +273,18 @@ export default function IssueCertificateModal({
                   value={studentName}
                   onChange={(e) => setStudentName(e.target.value)}
                   placeholder="e.g. Karthik Subramanian"
-                  className="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500 font-semibold text-xs sm:text-sm"
+                  className="w-full px-3 py-2.5 rounded-xl border border-sage-300 bg-[#FAFBF5] text-slate-900 focus:outline-none focus:ring-2 focus:ring-sage-500 font-semibold text-xs sm:text-sm"
                 />
               </div>
 
               <div>
-                <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1">
+                <label className="block font-bold text-slate-800 mb-1">
                   Certificate Type *
                 </label>
                 <select
                   value={type}
                   onChange={(e) => setType(e.target.value as any)}
-                  className="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500 font-semibold"
+                  className="w-full px-3 py-2.5 rounded-xl border border-sage-300 bg-[#FAFBF5] text-slate-900 focus:outline-none focus:ring-2 focus:ring-sage-500 font-semibold"
                 >
                   <option value="Course Completion">Course Completion Certificate</option>
                   <option value="Practical Internship">3-Month Practical Internship Certificate</option>
@@ -294,13 +294,13 @@ export default function IssueCertificateModal({
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1">
+                <label className="block font-bold text-slate-800 mb-1">
                   Course Program *
                 </label>
                 <select
                   value={courseName}
                   onChange={(e) => setCourseName(e.target.value)}
-                  className="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500 font-semibold"
+                  className="w-full px-3 py-2.5 rounded-xl border border-sage-300 bg-[#FAFBF5] text-slate-900 focus:outline-none focus:ring-2 focus:ring-sage-500 font-semibold"
                 >
                   <option value="Full Stack Web Development (MERN Stack)">Full Stack Web Development (MERN Stack)</option>
                   <option value="Digital Marketing & AI Growth Strategy">Digital Marketing & AI Growth Strategy</option>
@@ -312,7 +312,7 @@ export default function IssueCertificateModal({
               </div>
 
               <div>
-                <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1">
+                <label className="block font-bold text-slate-800 mb-1">
                   Custom Certificate ID (Leave blank to auto-generate)
                 </label>
                 <input
@@ -320,20 +320,20 @@ export default function IssueCertificateModal({
                   value={customId}
                   onChange={(e) => setCustomId(e.target.value)}
                   placeholder={type === "Practical Internship" ? "e.g. EIT-INT-2026-0107" : "e.g. EIT-CC-2026-0107"}
-                  className="w-full px-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white uppercase font-mono text-xs focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                  className="w-full px-3 py-2.5 rounded-xl border border-sage-300 bg-[#FAFBF5] text-slate-900 uppercase font-mono text-xs focus:outline-none focus:ring-2 focus:ring-sage-500"
                 />
               </div>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1">
+                <label className="block font-bold text-slate-800 mb-1">
                   Grade / Evaluation
                 </label>
                 <select
                   value={grade}
                   onChange={(e) => setGrade(e.target.value)}
-                  className="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white font-semibold"
+                  className="w-full px-3 py-2 rounded-xl border border-sage-300 bg-[#FAFBF5] text-slate-900 font-semibold"
                 >
                   <option value="Distinction · Grade A+">Distinction · Grade A+</option>
                   <option value="Excellence · Grade A">Excellence · Grade A</option>
@@ -342,7 +342,7 @@ export default function IssueCertificateModal({
               </div>
 
               <div>
-                <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1">
+                <label className="block font-bold text-slate-800 mb-1">
                   Project Deliverable Title
                 </label>
                 <input
@@ -350,13 +350,13 @@ export default function IssueCertificateModal({
                   value={liveProjectTitle}
                   onChange={(e) => setLiveProjectTitle(e.target.value)}
                   placeholder="e.g. Live Client Production Platform"
-                  className="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white"
+                  className="w-full px-3 py-2 rounded-xl border border-sage-300 bg-[#FAFBF5] text-slate-900"
                 />
               </div>
             </div>
 
             <div>
-              <label className="block font-bold text-slate-700 dark:text-slate-300 mb-1">
+              <label className="block font-bold text-slate-800 mb-1">
                 Skills / Tools Mastered (comma separated)
               </label>
               <input
@@ -364,22 +364,22 @@ export default function IssueCertificateModal({
                 value={skills}
                 onChange={(e) => setSkills(e.target.value)}
                 placeholder="e.g. React 19, Next.js, Node.js, MongoDB, AWS, Docker"
-                className="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-navy-950 text-slate-900 dark:text-white"
+                className="w-full px-3 py-2 rounded-xl border border-sage-300 bg-[#FAFBF5] text-slate-900"
               />
             </div>
 
-            <div className="pt-4 flex items-center justify-end gap-3 border-t border-slate-100 dark:border-slate-800">
+            <div className="pt-4 flex items-center justify-end gap-3 border-t border-sage-200">
               <button
                 type="button"
                 onClick={handleReset}
-                className="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold transition-colors"
+                className="px-4 py-2.5 rounded-xl bg-[#E5E8CE] hover:bg-sage-200 text-slate-800 font-bold transition-colors"
               >
                 Cancel
               </button>
               <button
                 type="submit"
                 disabled={loading}
-                className="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold shadow-md shadow-emerald-500/20 transition-all flex items-center gap-1.5 disabled:opacity-50"
+                className="px-6 py-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white font-bold shadow-md transition-all flex items-center gap-1.5 disabled:opacity-50"
               >
                 <Sparkles className="w-4 h-4" />
                 <span>{loading ? "Registering..." : "Issue & Register Certificate"}</span>

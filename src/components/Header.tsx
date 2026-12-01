@@ -50,42 +50,42 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
       slug: "digital-marketing",
       desc: "Run live Meta and Google ad campaigns with real budget. Master SEO, content, and analytics.",
       icon: TrendingUp,
-      color: "text-orange-500",
+      color: "text-[#5B7758]",
     },
     {
       name: "Full Stack Web Development",
       slug: "full-stack-development",
       desc: "Build full-stack web apps with React, Node.js, and MongoDB. Deploy production code to the cloud.",
       icon: Code2,
-      color: "text-blue-500",
+      color: "text-[#465F44]",
     },
     {
       name: "Data Analytics & BI",
       slug: "data-analytics",
       desc: "Clean, analyze, and visualize business data using SQL, Excel, Power BI, and Tableau dashboards.",
       icon: BarChart3,
-      color: "text-emerald-500",
+      color: "text-[#789575]",
     },
     {
       name: "Data Science & AI",
       slug: "data-science-and-ai",
       desc: "Work with Python, machine learning models, and real Generative AI tools on practical datasets.",
       icon: BrainCircuit,
-      color: "text-purple-500",
+      color: "text-[#5B7758]",
     },
     {
       name: "AWS & DevOps Engineering",
       slug: "cloud-and-devops",
       desc: "Deploy, scale, and manage cloud infrastructure using AWS services, Docker containers, and CI/CD.",
       icon: Cloud,
-      color: "text-cyan-500",
+      color: "text-[#465F44]",
     },
     {
       name: "Software Testing & Automation",
       slug: "software-testing",
       desc: "Learn manual testing, write automation test scripts in Selenium, and test backend APIs with Postman.",
       icon: CheckCircle2,
-      color: "text-rose-500",
+      color: "text-[#789575]",
     },
   ];
 
@@ -93,8 +93,8 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-white/95 dark:bg-navy-950/95 backdrop-blur-md shadow-md py-2.5 border-b border-slate-200 dark:border-slate-800"
-          : "bg-white/85 dark:bg-navy-950/85 backdrop-blur-sm py-4 border-b border-slate-100 dark:border-slate-800/60"
+          ? "bg-[#E5E8CE]/95 backdrop-blur-md shadow-md shadow-sage-900/5 py-2.5 border-b border-sage-300"
+          : "bg-[#E5E8CE]/85 backdrop-blur-sm py-4 border-b border-sage-200/80"
       }`}
     >
       <div className="max-w-[96%] xl:max-w-[94%] 2xl:max-w-[1680px] mx-auto px-2 sm:px-4 lg:px-6">
@@ -151,15 +151,15 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
               {/* Dropdown Menu */}
               {coursesDropdownOpen && (
                 <div className="absolute top-full -left-20 pt-3 w-[640px] transition-all duration-200">
-                  <div className="bg-white dark:bg-navy-900 rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-800 p-5 grid grid-cols-2 gap-3">
-                    <div className="col-span-2 pb-2 mb-1 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
-                      <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-500">
-                        <GraduationCap className="w-4 h-4 text-brand-600" />
+                  <div className="bg-[#F6F7EE] rounded-2xl shadow-2xl border border-sage-300 p-5 grid grid-cols-2 gap-3">
+                    <div className="col-span-2 pb-2 mb-1 border-b border-sage-200 flex items-center justify-between">
+                      <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-600">
+                        <GraduationCap className="w-4 h-4 text-sage-600" />
                         <span>All Courses Include Guaranteed Internship</span>
                       </div>
                       <Link
                         href="/courses"
-                        className="text-xs font-semibold text-brand-600 hover:underline flex items-center gap-1"
+                        className="text-xs font-semibold text-sage-700 hover:underline flex items-center gap-1"
                       >
                         View all <ArrowRight className="w-3 h-3" />
                       </Link>
@@ -171,18 +171,18 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
                         <Link
                           key={c.slug}
                           href={`/courses/${c.slug}`}
-                          className="flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors group/item border border-transparent hover:border-slate-200/60"
+                          className="flex items-start gap-3 p-3 rounded-xl hover:bg-[#E5E8CE]/80 transition-colors group/item border border-transparent hover:border-sage-300"
                         >
                           <div
-                            className={`p-2.5 rounded-lg bg-slate-100 dark:bg-slate-800 group-hover/item:bg-white dark:group-hover/item:bg-slate-700 shadow-sm shrink-0 mt-0.5 ${c.color}`}
+                            className={`p-2.5 rounded-lg bg-[#E5E8CE] group-hover/item:bg-[#F6F7EE] shadow-sm shrink-0 mt-0.5 ${c.color}`}
                           >
                             <IconComponent className="w-5 h-5" />
                           </div>
                           <div className="min-w-0">
-                            <h4 className="text-sm font-bold text-slate-800 dark:text-slate-100 group-hover/item:text-brand-600 transition-colors">
+                            <h4 className="text-sm font-bold text-slate-900 group-hover/item:text-sage-700 transition-colors">
                               {c.name}
                             </h4>
-                            <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2 leading-relaxed">
+                            <p className="text-xs text-slate-600 mt-1 line-clamp-2 leading-relaxed">
                               {c.desc}
                             </p>
                           </div>
@@ -232,9 +232,9 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
           <div className="hidden lg:flex items-center gap-4">
             <a
               href="tel:+916379427852"
-              className="flex items-center gap-2 text-xs font-bold text-slate-700 dark:text-slate-200 hover:text-brand-600 transition-colors"
+              className="flex items-center gap-2 text-xs font-bold text-slate-800 hover:text-sage-700 transition-colors"
             >
-              <div className="p-2 rounded-full bg-brand-50 dark:bg-brand-950 text-brand-600">
+              <div className="p-2 rounded-full bg-[#F6F7EE] border border-sage-300 text-sage-700">
                 <PhoneCall className="w-3.5 h-3.5" />
               </div>
               <span>+91 63794 27852</span>
@@ -242,7 +242,7 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
 
             <button
               onClick={onOpenDemoModal}
-              className="relative inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-brand-700 via-brand-600 to-accent-cyan shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all"
+              className="relative inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-gradient-to-r from-[#465F44] via-[#5B7758] to-[#789575] shadow-lg shadow-sage-900/15 hover:shadow-sage-900/25 hover:scale-[1.02] active:scale-[0.98] transition-all"
             >
               <Sparkles className="w-4 h-4" />
               <span>Book Free Demo</span>
@@ -253,13 +253,13 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
           <div className="flex lg:hidden items-center gap-3">
             <button
               onClick={onOpenDemoModal}
-              className="px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-brand-600"
+              className="px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-sage-600 hover:bg-sage-700"
             >
               Free Demo
             </button>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+              className="p-2 rounded-lg text-slate-800 hover:bg-[#D5DAC0]"
               aria-label="Toggle menu"
             >
               {mobileMenuOpen ? (
@@ -274,17 +274,17 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-white dark:bg-navy-950 border-b border-slate-200 dark:border-slate-800 px-4 pt-3 pb-6 max-h-[85vh] overflow-y-auto">
+        <div className="lg:hidden bg-[#F6F7EE] border-b border-sage-300 px-4 pt-3 pb-6 max-h-[85vh] overflow-y-auto">
           <div className="flex flex-col space-y-3">
             <Link
               href="/"
-              className="p-2 font-semibold text-slate-800 dark:text-slate-100 rounded-lg hover:bg-slate-100"
+              className="p-2 font-semibold text-slate-900 rounded-lg hover:bg-[#E5E8CE]"
             >
               Home
             </Link>
 
-            <div className="border-t border-b border-slate-100 dark:border-slate-800 py-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-slate-400 px-2">
+            <div className="border-t border-b border-sage-200 py-2">
+              <span className="text-xs font-bold uppercase tracking-wider text-slate-500 px-2">
                 Our Programs
               </span>
               <div className="mt-2 space-y-1">
@@ -292,10 +292,10 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
                   <Link
                     key={c.slug}
                     href={`/courses/${c.slug}`}
-                    className="flex flex-col p-2.5 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800"
+                    className="flex flex-col p-2.5 rounded-lg text-slate-800 hover:bg-[#E5E8CE]"
                   >
                     <span className="text-sm font-semibold">{c.name}</span>
-                    <span className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 line-clamp-2">
+                    <span className="text-xs text-slate-600 mt-0.5 line-clamp-2">
                       {c.desc}
                     </span>
                   </Link>
@@ -305,27 +305,27 @@ export default function Header({ onOpenDemoModal }: HeaderProps) {
 
             <Link
               href="/about"
-              className="p-2 font-semibold text-slate-800 dark:text-slate-100 rounded-lg hover:bg-slate-100"
+              className="p-2 font-semibold text-slate-900 rounded-lg hover:bg-[#E5E8CE]"
             >
               About Us
             </Link>
             <Link
               href="/blog"
-              className="p-2 font-semibold text-slate-800 dark:text-slate-100 rounded-lg hover:bg-slate-100"
+              className="p-2 font-semibold text-slate-900 rounded-lg hover:bg-[#E5E8CE]"
             >
               Blog
             </Link>
             <Link
               href="/contact"
-              className="p-2 font-semibold text-slate-800 dark:text-slate-100 rounded-lg hover:bg-slate-100"
+              className="p-2 font-semibold text-slate-900 rounded-lg hover:bg-[#E5E8CE]"
             >
               Contact
             </Link>
 
-            <div className="pt-3 border-t border-slate-200 dark:border-slate-800">
+            <div className="pt-3 border-t border-sage-200">
               <a
                 href="tel:+916379427852"
-                className="flex items-center justify-center gap-2 w-full py-3 rounded-xl border border-brand-600 text-brand-600 font-bold text-sm"
+                className="flex items-center justify-center gap-2 w-full py-3 rounded-xl border border-sage-600 text-sage-700 font-bold text-sm bg-[#E5E8CE]/60"
               >
                 <PhoneCall className="w-4 h-4" />
                 <span>Call Admissions: +91 63794 27852</span>

@@ -17,36 +17,36 @@ export default function WhyChooseUs() {
       icon: Laptop,
       title: "Real Budgets & Live Code, Never PPTs",
       desc: "In Digital Marketing, you set up and run campaigns with actual client ad spend on Meta & Google. In Web Dev, you write real code, push to GitHub, and deploy live apps.",
-      color: "text-cyan-600",
-      bgColor: "bg-cyan-50",
+      color: "text-sage-700",
+      bgColor: "bg-[#E5E8CE]",
     },
     {
       icon: Award,
       title: "Verified Internship Certificate",
       desc: "You don't just finish a course; you complete real client deliverables that you can showcase on LinkedIn and add to your resume with proof.",
-      color: "text-amber-600",
-      bgColor: "bg-amber-50",
+      color: "text-sage-700",
+      bgColor: "bg-[#E5E8CE]",
     },
     {
       icon: Users,
       title: "Only 10–15 Students Per Batch",
       desc: "No crowded 100-person halls. Small micro-batches mean your trainer checks your code every day, clears every doubt, and makes sure you never get left behind.",
-      color: "text-blue-600",
-      bgColor: "bg-blue-50",
+      color: "text-sage-700",
+      bgColor: "bg-[#E5E8CE]",
     },
     {
       icon: Briefcase,
       title: "1-on-1 Mock Interviews & Resume Review",
       desc: "We practice real technical interview questions with you, review your live portfolio projects, and optimize your resume for applicant tracking systems.",
-      color: "text-emerald-600",
-      bgColor: "bg-emerald-50",
+      color: "text-sage-700",
+      bgColor: "bg-[#E5E8CE]",
     },
     {
       icon: Layers,
       title: "In-Person Chennai Lab & Live Online",
       desc: "Learn hands-on at our Chennai training lab with dedicated workstations, or join live online sessions from anywhere with full class recordings.",
-      color: "text-purple-600",
-      bgColor: "bg-purple-50",
+      color: "text-sage-700",
+      bgColor: "bg-[#E5E8CE]",
     },
   ];
 
@@ -54,8 +54,8 @@ export default function WhyChooseUs() {
     <section className="py-8 sm:py-10 bg-transparent text-slate-900 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto space-y-2.5 mb-8">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold border border-emerald-200">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#E5E8CE] text-sage-800 text-xs font-bold border border-sage-300">
+            <CheckCircle2 className="w-4 h-4 text-sage-600" />
             <span>Why Students Learn With Us</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
@@ -72,10 +72,10 @@ export default function WhyChooseUs() {
             return (
               <div
                 key={idx}
-                className="p-7 rounded-3xl bg-white border border-slate-200/90 hover:border-emerald-500/50 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all"
+                className="p-7 rounded-3xl bg-[#FAFBF5] border border-sage-300 hover:border-[#789575] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all"
               >
                 <div
-                  className={`w-12 h-12 rounded-2xl ${pt.bgColor} flex items-center justify-center ${pt.color} mb-5`}
+                  className={`w-12 h-12 rounded-2xl ${pt.bgColor} border border-sage-300 flex items-center justify-center ${pt.color} mb-5`}
                 >
                   <Icon className="w-6 h-6" />
                 </div>

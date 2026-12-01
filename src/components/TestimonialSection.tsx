@@ -31,7 +31,7 @@ export default function TestimonialSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header with Google Badge */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-800 shadow-sm">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FAFBF5] border border-sage-300 text-xs font-bold text-slate-900 shadow-sm">
             {/* Google G SVG */}
             <svg className="w-4 h-4" viewBox="0 0 24 24">
               <path
@@ -55,7 +55,7 @@ export default function TestimonialSection() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight">
-            Real Reviews from <span className="gradient-text-amber">Real Students</span>
+            Real Reviews from <span className="gradient-text">Real Students</span>
           </h2>
           <p className="text-base sm:text-lg text-slate-600">
             Live reviews synced directly from our verified Google My Business profile.
@@ -63,16 +63,16 @@ export default function TestimonialSection() {
 
           {/* Rating Summary Card */}
           <div className="pt-2 flex flex-wrap items-center justify-center gap-6">
-            <div className="flex items-center gap-3 px-5 py-3 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div className="flex items-center gap-3 px-5 py-3 rounded-2xl bg-[#FAFBF5] border border-sage-300 shadow-sm">
               <span className="text-2xl font-extrabold text-slate-900">
                 {rating}
               </span>
-              <div className="flex items-center gap-0.5 text-amber-400">
+              <div className="flex items-center gap-0.5 text-amber-500">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
+                  <Star key={i} className="w-5 h-5 fill-amber-500 text-amber-500" />
                 ))}
               </div>
-              <span className="text-xs text-slate-600 font-semibold border-l border-slate-200 pl-3">
+              <span className="text-xs text-slate-700 font-semibold border-l border-sage-300 pl-3">
                 Based on <strong>{totalReviews}+ Google reviews</strong>
               </span>
             </div>
@@ -81,7 +81,7 @@ export default function TestimonialSection() {
               href={reviewUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold shadow-md shadow-brand-500/20 transition-all hover:scale-105"
+              className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-bold shadow-md shadow-sage-900/15 transition-all hover:scale-105"
             >
               <MessageSquarePlus className="w-4 h-4" />
               <span>Write a Review on Google</span>
@@ -94,7 +94,7 @@ export default function TestimonialSection() {
           {reviews.map((rev) => (
             <div
               key={rev.id}
-              className="relative p-7 rounded-3xl bg-white border border-slate-200/90 hover:border-amber-400/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between"
+              className="relative p-7 rounded-3xl bg-[#FAFBF5] border border-sage-300 hover:border-[#789575] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between"
             >
               <div>
                 {/* Header: User Info & Google Badge */}

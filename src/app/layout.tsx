@@ -141,7 +141,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="antialiased min-h-screen flex flex-col font-sans bg-white dark:bg-navy-950 text-slate-900 dark:text-slate-100">
+      <body className="antialiased min-h-screen flex flex-col font-sans bg-[#E5E8CE] text-slate-900">
         {children}
       </body>
     </html>

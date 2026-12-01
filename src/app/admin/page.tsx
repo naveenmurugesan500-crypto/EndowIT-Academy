@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
@@ -303,14 +303,14 @@ export default function AdminDashboard() {
   );
 
   return (
-    <div className="min-h-screen bg-slate-100 dark:bg-navy-950 text-slate-800 dark:text-slate-100">
+    <div className="min-h-screen bg-[#E5E8CE] text-slate-900">
       {/* Top Bar */}
-      <header className="bg-white dark:bg-navy-900 border-b border-slate-200 dark:border-slate-800 sticky top-0 z-30">
+      <header className="bg-[#FAFBF5] border-b border-sage-300 sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Link
               href="/"
-              className="p-2 rounded-xl text-slate-500 hover:text-slate-800 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              className="p-2 rounded-xl text-slate-500 hover:text-slate-800 dark:hover:text-white hover:bg-sage-200 transition-colors"
               title="Return to Website"
             >
               <ArrowLeft className="w-5 h-5" />
@@ -340,7 +340,7 @@ export default function AdminDashboard() {
 
             <button
               onClick={fetchData}
-              className="p-2 rounded-xl border border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 transition-colors"
+              className="p-2 rounded-xl border border-sage-300 hover:bg-[#E5E8CE] text-slate-600 dark:text-slate-300 transition-colors"
               title="Refresh Data"
             >
               <RefreshCw
@@ -360,7 +360,7 @@ export default function AdminDashboard() {
         </div>
 
         {/* Tab Navigation */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex space-x-1 sm:space-x-4 border-t border-slate-100 dark:border-slate-800/80 overflow-x-auto">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex space-x-1 sm:space-x-4 border-t border-sage-200 overflow-x-auto">
           <button
             onClick={() => setActiveTab("leads")}
             className={`py-3 px-3 sm:px-4 text-xs sm:text-sm font-bold border-b-2 flex items-center gap-2 transition-colors whitespace-nowrap ${
@@ -457,13 +457,13 @@ export default function AdminDashboard() {
                   placeholder="Search by name, phone, course..."
                   value={leadSearch}
                   onChange={(e) => setLeadSearch(e.target.value)}
-                  className="w-full pl-10 pr-4 py-2 rounded-xl text-xs bg-white dark:bg-navy-900 border border-slate-300 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500"
+                  className="w-full pl-10 pr-4 py-2 rounded-xl text-xs bg-[#FAFBF5] border border-sage-300 focus:outline-none focus:ring-2 focus:ring-brand-500"
                 />
               </div>
             </div>
 
             {filteredLeads.length === 0 ? (
-              <div className="p-12 text-center rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800">
+              <div className="p-12 text-center rounded-3xl bg-[#FAFBF5] border border-sage-300">
                 <Users className="w-12 h-12 text-slate-400 mx-auto mb-3" />
                 <h4 className="text-base font-bold text-slate-700 dark:text-slate-200">
                   No Inquiries Yet
@@ -473,9 +473,9 @@ export default function AdminDashboard() {
                 </p>
               </div>
             ) : (
-              <div className="overflow-x-auto rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div className="overflow-x-auto rounded-2xl bg-[#FAFBF5] border border-sage-300 shadow-sm">
                 <table className="w-full text-left text-xs">
-                  <thead className="bg-slate-50 dark:bg-navy-950/80 border-b border-slate-200 dark:border-slate-800 text-slate-500 uppercase font-bold tracking-wider">
+                  <thead className="bg-[#E5E8CE] border-b border-sage-300 text-slate-500 uppercase font-bold tracking-wider">
                     <tr>
                       <th className="py-3.5 px-4">Candidate</th>
                       <th className="py-3.5 px-4">Contact</th>
@@ -594,7 +594,7 @@ export default function AdminDashboard() {
                   type="button"
                   onClick={handleSyncGoogleReviews}
                   disabled={syncingGoogle}
-                  className="px-4 py-2 rounded-xl text-xs font-bold bg-white dark:bg-navy-900 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 flex items-center gap-1.5 shadow-sm"
+                  className="px-4 py-2 rounded-xl text-xs font-bold bg-[#FAFBF5] border border-sage-300 text-slate-700 dark:text-slate-200 hover:bg-slate-50 flex items-center gap-1.5 shadow-sm"
                 >
                   <RefreshCw
                     className={`w-3.5 h-3.5 ${syncingGoogle ? "animate-spin" : ""}`}
@@ -616,7 +616,7 @@ export default function AdminDashboard() {
             {/* GMB Settings Form */}
             <form
               onSubmit={handleSaveSEO}
-              className="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4"
+              className="p-6 rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-sm space-y-4"
             >
               <h3 className="text-sm font-bold uppercase tracking-wider text-brand-600 border-b pb-2 border-slate-100 dark:border-slate-800">
                 Google Business Profile Connection
@@ -640,7 +640,7 @@ export default function AdminDashboard() {
                         },
                       })
                     }
-                    className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700 font-mono"
+                    className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300 font-mono"
                   />
                   <p className="text-[10px] text-slate-400 mt-1">
                     Find your Place ID from Google Place ID Finder or share your Google Maps link.
@@ -664,7 +664,7 @@ export default function AdminDashboard() {
                         },
                       })
                     }
-                    className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                    className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                   />
                   <p className="text-[10px] text-slate-400 mt-1">
                     When visitors click &ldquo;Write a Review on Google&rdquo;, they are taken here.
@@ -688,7 +688,7 @@ export default function AdminDashboard() {
                         },
                       })
                     }
-                    className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700 font-mono"
+                    className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300 font-mono"
                   />
                   <p className="text-[10px] text-slate-400 mt-1">
                     Google Cloud Console Places API Key. If empty, the site displays your verified reviews directly.
@@ -710,7 +710,7 @@ export default function AdminDashboard() {
                         },
                       })
                     }
-                    className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                    className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                   >
                     <option value={5}>Show 5 Stars Only</option>
                     <option value={4}>Show 4 Stars and Above</option>
@@ -734,7 +734,7 @@ export default function AdminDashboard() {
             {showAddReview && (
               <form
                 onSubmit={handleAddCustomReview}
-                className="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-brand-500 shadow-xl space-y-4"
+                className="p-6 rounded-3xl bg-[#FAFBF5] border border-brand-500 shadow-xl space-y-4"
               >
                 <div className="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-slate-800">
                   <h4 className="text-sm font-bold text-slate-900 dark:text-white">
@@ -765,7 +765,7 @@ export default function AdminDashboard() {
                           author_name: e.target.value,
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                     />
                   </div>
 
@@ -781,7 +781,7 @@ export default function AdminDashboard() {
                           rating: Number(e.target.value),
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                     >
                       <option value={5}>⭐⭐⭐⭐⭐ 5 Stars</option>
                       <option value={4}>⭐⭐⭐⭐ 4 Stars</option>
@@ -802,7 +802,7 @@ export default function AdminDashboard() {
                           relative_time_description: e.target.value,
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                     />
                   </div>
                 </div>
@@ -819,7 +819,7 @@ export default function AdminDashboard() {
                     onChange={(e) =>
                       setNewReview({ ...newReview, text: e.target.value })
                     }
-                    className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                    className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                   />
                 </div>
 
@@ -844,7 +844,7 @@ export default function AdminDashboard() {
                 {(siteConfig.gmb?.customReviews || []).map((rev) => (
                   <div
                     key={rev.id}
-                    className="p-4 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm flex items-start justify-between gap-4"
+                    className="p-4 rounded-2xl bg-[#FAFBF5] border border-sage-300 shadow-sm flex items-start justify-between gap-4"
                   >
                     <div className="space-y-1">
                       <div className="flex items-center gap-2">
@@ -938,8 +938,8 @@ export default function AdminDashboard() {
 
             {/* Editing Course Modal / Inline Form */}
             {editingCourse && (
-              <div className="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-brand-500 shadow-xl space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800">
+              <div className="p-6 rounded-3xl bg-[#FAFBF5] border border-brand-500 shadow-xl space-y-4">
+                <div className="flex items-center justify-between pb-3 border-b border-sage-300">
                   <h3 className="text-lg font-bold text-slate-900 dark:text-white">
                     {isNewCourse ? "Add New Course" : "Edit Course: " + editingCourse.title}
                   </h3>
@@ -967,7 +967,7 @@ export default function AdminDashboard() {
                             title: e.target.value,
                           })
                         }
-                        className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                        className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                       />
                     </div>
 
@@ -985,7 +985,7 @@ export default function AdminDashboard() {
                             slug: e.target.value,
                           })
                         }
-                        className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                        className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                       />
                     </div>
 
@@ -1001,7 +1001,7 @@ export default function AdminDashboard() {
                             category: e.target.value,
                           })
                         }
-                        className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                        className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                       >
                         <option value="Development">Development</option>
                         <option value="Data & AI">Data & AI</option>
@@ -1024,7 +1024,7 @@ export default function AdminDashboard() {
                             duration: e.target.value,
                           })
                         }
-                        className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                        className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                       />
                     </div>
 
@@ -1041,7 +1041,7 @@ export default function AdminDashboard() {
                             salaryRange: e.target.value,
                           })
                         }
-                        className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                        className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                       />
                     </div>
 
@@ -1058,7 +1058,7 @@ export default function AdminDashboard() {
                             badge: e.target.value,
                           })
                         }
-                        className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                        className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                       />
                     </div>
                   </div>
@@ -1076,7 +1076,7 @@ export default function AdminDashboard() {
                           shortDescription: e.target.value,
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                     />
                   </div>
 
@@ -1093,7 +1093,7 @@ export default function AdminDashboard() {
                           overview: e.target.value,
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                     />
                   </div>
 
@@ -1113,7 +1113,7 @@ export default function AdminDashboard() {
                             .filter(Boolean),
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                     />
                   </div>
 
@@ -1142,7 +1142,7 @@ export default function AdminDashboard() {
               {courses.map((course) => (
                 <div
                   key={course.id}
-                  className="p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm flex items-start justify-between gap-4"
+                  className="p-5 rounded-2xl bg-[#FAFBF5] border border-sage-300 shadow-sm flex items-start justify-between gap-4"
                 >
                   <div className="space-y-1">
                     <div className="flex items-center gap-2">
@@ -1173,7 +1173,7 @@ export default function AdminDashboard() {
                         setEditingCourse(course);
                         setIsNewCourse(false);
                       }}
-                      className="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200"
+                      className="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-sage-200 text-slate-700 dark:text-slate-200"
                       title="Edit Course"
                     >
                       <Edit className="w-4 h-4" />
@@ -1231,8 +1231,8 @@ export default function AdminDashboard() {
 
             {/* Editing Blog Form */}
             {editingBlog && (
-              <div className="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-brand-500 shadow-xl space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800">
+              <div className="p-6 rounded-3xl bg-[#FAFBF5] border border-brand-500 shadow-xl space-y-4">
+                <div className="flex items-center justify-between pb-3 border-b border-sage-300">
                   <h3 className="text-lg font-bold text-slate-900 dark:text-white">
                     {isNewBlog ? "Write New Article" : "Edit Article: " + editingBlog.title}
                   </h3>
@@ -1257,7 +1257,7 @@ export default function AdminDashboard() {
                         onChange={(e) =>
                           setEditingBlog({ ...editingBlog, title: e.target.value })
                         }
-                        className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                        className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                       />
                     </div>
 
@@ -1272,7 +1272,7 @@ export default function AdminDashboard() {
                         onChange={(e) =>
                           setEditingBlog({ ...editingBlog, slug: e.target.value })
                         }
-                        className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                        className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                       />
                     </div>
 
@@ -1291,7 +1291,7 @@ export default function AdminDashboard() {
                             })
                           }
                           placeholder="Category"
-                          className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                          className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                         />
                         <input
                           type="text"
@@ -1303,7 +1303,7 @@ export default function AdminDashboard() {
                             })
                           }
                           placeholder="5 min read"
-                          className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                          className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                         />
                       </div>
                     </div>
@@ -1324,7 +1324,7 @@ export default function AdminDashboard() {
                               .filter(Boolean),
                           })
                         }
-                        className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                        className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                       />
                     </div>
                   </div>
@@ -1342,7 +1342,7 @@ export default function AdminDashboard() {
                           excerpt: e.target.value,
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                     />
                   </div>
 
@@ -1359,7 +1359,7 @@ export default function AdminDashboard() {
                           content: e.target.value,
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700 font-mono"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300 font-mono"
                     />
                   </div>
 
@@ -1388,7 +1388,7 @@ export default function AdminDashboard() {
               {blogs.map((b) => (
                 <div
                   key={b.id}
-                  className="p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm flex items-start justify-between gap-4"
+                  className="p-5 rounded-2xl bg-[#FAFBF5] border border-sage-300 shadow-sm flex items-start justify-between gap-4"
                 >
                   <div className="space-y-1">
                     <div className="flex items-center gap-2">
@@ -1413,7 +1413,7 @@ export default function AdminDashboard() {
                         setEditingBlog(b);
                         setIsNewBlog(false);
                       }}
-                      className="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200"
+                      className="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-sage-200 text-slate-700 dark:text-slate-200"
                       title="Edit Article"
                     >
                       <Edit className="w-4 h-4" />
@@ -1447,7 +1447,7 @@ export default function AdminDashboard() {
 
             <form
               onSubmit={handleSaveSEO}
-              className="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-5"
+              className="p-6 rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-sm space-y-5"
             >
               <div className="space-y-3">
                 <h3 className="text-sm font-bold uppercase tracking-wider text-brand-600 border-b pb-2 border-slate-100 dark:border-slate-800">
@@ -1467,7 +1467,7 @@ export default function AdminDashboard() {
                         seoTitle: e.target.value,
                       })
                     }
-                    className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                    className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                   />
                 </div>
 
@@ -1484,7 +1484,7 @@ export default function AdminDashboard() {
                         seoDescription: e.target.value,
                       })
                     }
-                    className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                    className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                   />
                 </div>
 
@@ -1501,7 +1501,7 @@ export default function AdminDashboard() {
                         keywords: e.target.value,
                       })
                     }
-                    className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                    className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                   />
                 </div>
               </div>
@@ -1528,7 +1528,7 @@ export default function AdminDashboard() {
                           },
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                     />
                   </div>
 
@@ -1548,7 +1548,7 @@ export default function AdminDashboard() {
                           },
                         })
                       }
-                      className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                      className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                     />
                   </div>
                 </div>
@@ -1569,7 +1569,7 @@ export default function AdminDashboard() {
                         },
                       })
                     }
-                    className="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-navy-950 border border-slate-300 dark:border-slate-700"
+                    className="w-full px-3 py-2 rounded-xl text-xs bg-[#F4F6EA] border border-sage-300"
                   />
                 </div>
               </div>
@@ -1591,7 +1591,7 @@ export default function AdminDashboard() {
         {activeTab === "certificates" && (
           <div className="space-y-6">
             {/* Header with Search and Issue Button */}
-            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 p-5 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 p-5 rounded-2xl bg-[#FAFBF5] border border-sage-300 shadow-sm">
               <div className="space-y-1">
                 <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
                   <Award className="w-5 h-5 text-emerald-600" />
@@ -1630,15 +1630,15 @@ export default function AdminDashboard() {
                 value={certSearch}
                 onChange={(e) => setCertSearch(e.target.value)}
                 placeholder="Search certificate by student name, ID, or course..."
-                className="w-full pl-10 pr-4 py-2.5 rounded-xl text-xs sm:text-sm bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                className="w-full pl-10 pr-4 py-2.5 rounded-xl text-xs sm:text-sm bg-[#FAFBF5] border border-sage-300 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
               />
             </div>
 
             {/* Certificates Table */}
-            <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-navy-900 overflow-hidden shadow-sm">
+            <div className="rounded-2xl border border-sage-300 bg-[#FAFBF5] overflow-hidden shadow-sm">
               <div className="overflow-x-auto">
                 <table className="w-full text-left text-xs">
-                  <thead className="bg-slate-50 dark:bg-navy-950 text-slate-600 dark:text-slate-400 font-bold uppercase tracking-wider border-b border-slate-200 dark:border-slate-800">
+                  <thead className="bg-[#F4F6EA] text-slate-600 dark:text-slate-400 font-bold uppercase tracking-wider border-b border-sage-300">
                     <tr>
                       <th className="p-4">Certificate ID</th>
                       <th className="p-4">Student Name</th>
@@ -1680,7 +1680,7 @@ export default function AdminDashboard() {
                               className={`px-2.5 py-1 rounded-full text-[10px] font-bold ${
                                 cert.type === "Practical Internship"
                                   ? "bg-emerald-50 text-emerald-800 border border-emerald-200"
-                                  : "bg-blue-50 text-blue-800 border border-blue-200"
+                                  : "bg-sage-100 text-sage-900 border border-sage-300"
                               }`}
                             >
                               {cert.type}

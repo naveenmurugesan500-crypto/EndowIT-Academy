@@ -30,27 +30,27 @@ function EndoviMascot({ className = "w-10 h-10", animated = false }: { className
         <defs>
           {/* Head 3D Gradient */}
           <linearGradient id="robotHeadGrad" x1="20" y1="20" x2="100" y2="100" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#ffffff" />
-            <stop offset="45%" stopColor="#e2e8f0" />
-            <stop offset="100%" stopColor="#cbd5e1" />
+            <stop offset="0%" stopColor="#FAFBF4" />
+            <stop offset="45%" stopColor="#E5E8CE" />
+            <stop offset="100%" stopColor="#C8D0B2" />
           </linearGradient>
 
           {/* Screen Visor Gradient */}
           <linearGradient id="visorGrad" x1="30" y1="40" x2="90" y2="90" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#0f172a" />
-            <stop offset="100%" stopColor="#1e293b" />
+            <stop offset="0%" stopColor="#1E2B1D" />
+            <stop offset="100%" stopColor="#2B3D29" />
           </linearGradient>
 
           {/* Glowing Eyes Gradient */}
           <linearGradient id="eyeGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#38bdf8" />
-            <stop offset="100%" stopColor="#0284c7" />
+            <stop offset="0%" stopColor="#E5E8CE" />
+            <stop offset="100%" stopColor="#94AC90" />
           </linearGradient>
 
           {/* Headphone Ears Gradient */}
           <linearGradient id="earGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#3b82f6" />
-            <stop offset="100%" stopColor="#1d4ed8" />
+            <stop offset="0%" stopColor="#789575" />
+            <stop offset="100%" stopColor="#465F44" />
           </linearGradient>
 
           {/* Antenna Glow */}
@@ -222,42 +222,42 @@ export default function Chatbot() {
         <div className="relative flex flex-col items-start gap-2">
           {/* Cute Speech Bubble Popover */}
           {showBubble && (
-            <div className="relative animate-bounce bg-white dark:bg-navy-900 text-slate-800 dark:text-white px-3.5 py-2 rounded-2xl shadow-xl border border-slate-200 dark:border-slate-800 text-xs font-bold flex items-center gap-2">
+            <div className="relative animate-bounce bg-[#F6F7EE] text-slate-900 px-3.5 py-2 rounded-2xl shadow-xl border border-sage-300 text-xs font-bold flex items-center gap-2">
               <span>Hi! I am Endovi 👋 Need help?</span>
               <button
                 onClick={(e) => {
                   e.stopPropagation();
                   setShowBubble(false);
                 }}
-                className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-0.5 rounded-md"
+                className="text-slate-500 hover:text-slate-800 p-0.5 rounded-md"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
               {/* Bubble Arrow */}
-              <div className="absolute -bottom-1.5 left-6 w-3 h-3 bg-white dark:bg-navy-900 border-b border-r border-slate-200 dark:border-slate-800 rotate-45" />
+              <div className="absolute -bottom-1.5 left-6 w-3 h-3 bg-[#F6F7EE] border-b border-r border-sage-300 rotate-45" />
             </div>
           )}
 
           {/* Floating Mascot Button */}
           <button
             onClick={() => setIsOpen(true)}
-            className="group relative flex items-center gap-3 p-2 pr-4 rounded-full bg-gradient-to-r from-brand-600 via-indigo-600 to-brand-700 hover:from-brand-500 hover:to-indigo-500 text-white shadow-2xl shadow-indigo-500/40 hover:scale-105 active:scale-95 transition-all duration-200 border-2 border-white/30"
+            className="group relative flex items-center gap-3 p-2 pr-4 rounded-full bg-gradient-to-r from-[#465F44] via-[#5B7758] to-[#789575] hover:from-[#3A5038] hover:to-[#658262] text-white shadow-2xl shadow-sage-900/30 hover:scale-105 active:scale-95 transition-all duration-200 border-2 border-[#E5E8CE]/60"
             aria-label="Open Endovi Assistant"
           >
             {/* 3D Toy Robot Mascot Icon */}
-            <div className="relative w-11 h-11 rounded-full bg-white/20 p-1 backdrop-blur-sm border border-white/40 shadow-inner flex items-center justify-center group-hover:rotate-6 transition-transform">
+            <div className="relative w-11 h-11 rounded-full bg-[#E5E8CE]/25 p-1 backdrop-blur-sm border border-[#E5E8CE]/50 shadow-inner flex items-center justify-center group-hover:rotate-6 transition-transform">
               <EndoviMascot className="w-9 h-9" animated={false} />
               {/* Online Green Indicator */}
-              <span className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-400 border-2 border-brand-800 animate-pulse" />
+              <span className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#E5E8CE] border-2 border-[#465F44] animate-pulse" />
             </div>
 
             <div className="text-left hidden sm:block">
-              <span className="block text-[10px] font-extrabold uppercase tracking-wider text-amber-300 leading-none">
+              <span className="block text-[10px] font-extrabold uppercase tracking-wider text-[#E5E8CE] leading-none">
                 Endovi · AI Buddy
               </span>
               <span className="text-xs font-bold leading-tight flex items-center gap-1 mt-0.5">
                 <span>Ask Anything</span>
-                <Sparkles className="w-3 h-3 text-amber-300" />
+                <Sparkles className="w-3 h-3 text-[#E5E8CE]" />
               </span>
             </div>
           </button>
@@ -266,22 +266,22 @@ export default function Chatbot() {
 
       {/* 2. CHATBOT WINDOW DIALOG */}
       {isOpen && (
-        <div className="relative w-[92vw] sm:w-[380px] md:w-[410px] h-[520px] max-h-[85vh] bg-white dark:bg-navy-900 rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-800 flex flex-col overflow-hidden animate-fade-in text-slate-900 dark:text-white">
+        <div className="relative w-[92vw] sm:w-[380px] md:w-[410px] h-[520px] max-h-[85vh] bg-[#F6F7EE] rounded-3xl shadow-2xl border border-sage-300 flex flex-col overflow-hidden animate-fade-in text-slate-900">
           {/* Header with Mascot Doll */}
-          <div className="p-3.5 bg-gradient-to-r from-brand-700 via-indigo-700 to-brand-800 text-white flex items-center justify-between shadow-md">
+          <div className="p-3.5 bg-gradient-to-r from-[#465F44] via-[#5B7758] to-[#789575] text-white flex items-center justify-between shadow-md">
             <div className="flex items-center gap-2.5">
-              <div className="relative w-11 h-11 rounded-2xl bg-white/15 border border-white/30 flex items-center justify-center shadow-inner">
+              <div className="relative w-11 h-11 rounded-2xl bg-[#E5E8CE]/20 border border-[#E5E8CE]/40 flex items-center justify-center shadow-inner">
                 <EndoviMascot className="w-9 h-9" />
-                <span className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-400 border-2 border-brand-800" />
+                <span className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#E5E8CE] border-2 border-[#465F44]" />
               </div>
               <div>
                 <h3 className="text-sm font-extrabold flex items-center gap-1.5 leading-none">
                   <span>Endovi</span>
-                  <span className="text-[10px] font-bold bg-amber-400 text-brand-950 px-2 py-0.5 rounded-full">
+                  <span className="text-[10px] font-bold bg-[#E5E8CE] text-[#212E20] px-2 py-0.5 rounded-full">
                     AI Buddy
                   </span>
                 </h3>
-                <p className="text-[11px] text-brand-200 mt-1">
+                <p className="text-[11px] text-[#E5E8CE] mt-1">
                   24/7 Practical Course Guide · Online
                 </p>
               </div>
@@ -290,14 +290,14 @@ export default function Chatbot() {
             <div className="flex items-center gap-1">
               <button
                 onClick={() => setMessages(initialMessages)}
-                className="p-1.5 rounded-xl hover:bg-white/15 text-brand-200 hover:text-white transition-colors"
+                className="p-1.5 rounded-xl hover:bg-white/15 text-[#E5E8CE] hover:text-white transition-colors"
                 title="Restart Chat"
               >
                 <RefreshCw className="w-4 h-4" />
               </button>
               <button
                 onClick={() => setIsOpen(false)}
-                className="p-1.5 rounded-xl hover:bg-white/15 text-brand-200 hover:text-white transition-colors"
+                className="p-1.5 rounded-xl hover:bg-white/15 text-[#E5E8CE] hover:text-white transition-colors"
                 title="Close Chat"
               >
                 <X className="w-5 h-5" />
@@ -306,29 +306,29 @@ export default function Chatbot() {
           </div>
 
           {/* Quick Notice Banner */}
-          <div className="px-4 py-2 bg-indigo-50/80 dark:bg-navy-950 border-b border-indigo-100 dark:border-slate-800 flex items-center justify-between text-[11px] text-indigo-900 dark:text-indigo-300 font-semibold">
+          <div className="px-4 py-2 bg-[#E5E8CE] border-b border-sage-300 flex items-center justify-between text-[11px] text-slate-900 font-semibold">
             <span className="flex items-center gap-1.5">
-              <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+              <Sparkles className="w-3.5 h-3.5 text-sage-700" />
               <span>Opening Offer: Flat ₹5,000 for First 20 Seats</span>
             </span>
             <Link
               href="/opening-offer"
               onClick={() => setIsOpen(false)}
-              className="underline font-bold text-indigo-700 hover:text-indigo-900"
+              className="underline font-bold text-sage-700 hover:text-sage-900"
             >
               Claim
             </Link>
           </div>
 
           {/* Message List */}
-          <div className="flex-1 p-4 overflow-y-auto space-y-3.5 text-xs bg-slate-50/60 dark:bg-navy-950/40">
+          <div className="flex-1 p-4 overflow-y-auto space-y-3.5 text-xs bg-[#E5E8CE]/45">
             {messages.map((m) => (
               <div
                 key={m.id}
                 className={`flex gap-2.5 ${m.sender === "user" ? "justify-end" : "justify-start"}`}
               >
                 {m.sender === "bot" && (
-                  <div className="w-8 h-8 rounded-xl bg-white dark:bg-navy-800 border border-slate-200 dark:border-slate-700 p-0.5 flex items-center justify-center shrink-0 shadow-xs">
+                  <div className="w-8 h-8 rounded-xl bg-[#F6F7EE] border border-sage-300 p-0.5 flex items-center justify-center shrink-0 shadow-xs">
                     <EndoviMascot className="w-7 h-7" />
                   </div>
                 )}
@@ -337,8 +337,8 @@ export default function Chatbot() {
                   <div
                     className={`p-3.5 rounded-2xl leading-relaxed whitespace-pre-line shadow-xs ${
                       m.sender === "user"
-                        ? "bg-brand-600 text-white rounded-tr-none font-medium"
-                        : "bg-white dark:bg-navy-900 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 rounded-tl-none font-normal"
+                        ? "bg-sage-600 text-white rounded-tr-none font-medium"
+                        : "bg-[#FAFBF5] text-slate-900 border border-sage-200 rounded-tl-none font-normal"
                     }`}
                   >
                     {sanitizeCleanText(m.text)}
@@ -352,7 +352,7 @@ export default function Chatbot() {
                           href={m.actionLink.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-[11px] shadow-sm transition-all"
+                          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white font-bold text-[11px] shadow-sm transition-all"
                         >
                           <span>{m.actionLink.label}</span>
                           <ExternalLink className="w-3 h-3" />
@@ -361,7 +361,7 @@ export default function Chatbot() {
                         <Link
                           href={m.actionLink.href}
                           onClick={() => setIsOpen(false)}
-                          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-700 font-bold text-[11px] border border-brand-200 transition-colors"
+                          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-[#E5E8CE] hover:bg-[#D5DAC0] text-sage-800 font-bold text-[11px] border border-sage-300 transition-colors"
                         >
                           <span>{m.actionLink.label}</span>
                           <ArrowRight className="w-3 h-3" />
@@ -378,7 +378,7 @@ export default function Chatbot() {
                           key={idx}
                           type="button"
                           onClick={() => handleSend(q)}
-                          className="px-2.5 py-1 rounded-lg bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500 hover:text-brand-600 font-medium text-[11px] text-slate-600 dark:text-slate-300 shadow-xs transition-colors"
+                          className="px-2.5 py-1 rounded-lg bg-[#FAFBF5] border border-sage-300 hover:border-sage-600 hover:text-sage-700 font-medium text-[11px] text-slate-700 shadow-xs transition-colors"
                         >
                           {q}
                         </button>
@@ -386,13 +386,13 @@ export default function Chatbot() {
                     </div>
                   )}
 
-                  <span className="block text-[10px] text-slate-400 dark:text-slate-500 text-right">
+                  <span className="block text-[10px] text-slate-500 text-right">
                     {m.timestamp}
                   </span>
                 </div>
 
                 {m.sender === "user" && (
-                  <div className="w-7 h-7 rounded-xl bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 flex items-center justify-center shrink-0">
+                  <div className="w-7 h-7 rounded-xl bg-sage-200 text-slate-800 flex items-center justify-center shrink-0">
                     <User className="w-4 h-4" />
                   </div>
                 )}
@@ -400,8 +400,8 @@ export default function Chatbot() {
             ))}
 
             {isTyping && (
-              <div className="flex items-center gap-2 text-slate-400 text-xs pl-9">
-                <span className="w-2 h-2 rounded-full bg-brand-500 animate-ping" />
+              <div className="flex items-center gap-2 text-slate-500 text-xs pl-9">
+                <span className="w-2 h-2 rounded-full bg-sage-500 animate-ping" />
                 <span>Endovi is typing...</span>
               </div>
             )}
@@ -414,19 +414,19 @@ export default function Chatbot() {
               e.preventDefault();
               handleSend();
             }}
-            className="p-3 bg-white dark:bg-navy-900 border-t border-slate-200 dark:border-slate-800 flex items-center gap-2"
+            className="p-3 bg-[#F6F7EE] border-t border-sage-300 flex items-center gap-2"
           >
             <input
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Chat with Endovi (e.g. 'Hi', 'Which course?', 'Offer?')..."
-              className="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-navy-950 text-xs text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500"
+              className="flex-1 px-3.5 py-2.5 rounded-xl border border-sage-300 bg-[#FAFBF5] text-xs text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sage-500"
             />
             <button
               type="submit"
               disabled={!input.trim()}
-              className="p-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white disabled:opacity-40 transition-colors shadow-sm"
+              className="p-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white disabled:opacity-40 transition-colors shadow-sm"
               title="Send Message"
             >
               <Send className="w-4 h-4" />

@@ -38,14 +38,14 @@ export default function ClientShell({ children }: ClientShellProps) {
 
       {/* Permanently Fixed Floating Social Media & WhatsApp Dock */}
       <div
-        className="fixed bottom-6 right-4 sm:right-6 z-40 flex items-center gap-1.5 p-2 rounded-2xl bg-white/95 dark:bg-navy-950/95 backdrop-blur-md border border-slate-200/90 dark:border-slate-800 shadow-2xl shadow-slate-900/20 hover:shadow-brand-500/20"
+        className="fixed bottom-6 right-4 sm:right-6 z-40 flex items-center gap-1.5 p-2 rounded-2xl bg-[#F6F7EE]/95 backdrop-blur-md border border-sage-300 shadow-2xl shadow-sage-900/15 hover:shadow-sage-900/25"
       >
         {/* WhatsApp Main Quick Action Button */}
         <a
           href="https://wa.me/916379427852?text=Hi%20EndowIT%20Academy,%20I%20would%20like%20to%20know%20about%20your%20courses%20and%20the%20Grand%20Opening%20Offer."
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white shadow-md shadow-emerald-500/30 hover:scale-105 transition-all text-xs font-bold"
+          className="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white shadow-md shadow-sage-900/20 hover:scale-105 transition-all text-xs font-bold"
           title="Chat on WhatsApp"
         >
           <span className="relative flex h-2 w-2">
@@ -61,7 +61,7 @@ export default function ClientShell({ children }: ClientShellProps) {
           href="https://www.instagram.com"
           target="_blank"
           rel="noopener noreferrer"
-          className="p-2.5 rounded-xl text-slate-500 hover:text-pink-600 hover:bg-pink-50 dark:hover:bg-pink-950/40 transition-all"
+          className="p-2.5 rounded-xl text-slate-600 hover:text-sage-700 hover:bg-[#E5E8CE] transition-all"
           title="Instagram"
           aria-label="Instagram"
         >
@@ -73,7 +73,7 @@ export default function ClientShell({ children }: ClientShellProps) {
           href="https://www.facebook.com"
           target="_blank"
           rel="noopener noreferrer"
-          className="p-2.5 rounded-xl text-slate-500 hover:text-blue-600 hover:bg-blue-50 dark:hover:bg-blue-950/40 transition-all"
+          className="p-2.5 rounded-xl text-slate-600 hover:text-sage-700 hover:bg-[#E5E8CE] transition-all"
           title="Facebook"
           aria-label="Facebook"
         >
@@ -85,7 +85,7 @@ export default function ClientShell({ children }: ClientShellProps) {
           href="https://www.youtube.com"
           target="_blank"
           rel="noopener noreferrer"
-          className="p-2.5 rounded-xl text-slate-500 hover:text-red-600 hover:bg-red-50 dark:hover:bg-red-950/40 transition-all"
+          className="p-2.5 rounded-xl text-slate-600 hover:text-sage-700 hover:bg-[#E5E8CE] transition-all"
           title="YouTube"
           aria-label="YouTube"
         >
@@ -97,7 +97,7 @@ export default function ClientShell({ children }: ClientShellProps) {
           href="https://www.linkedin.com"
           target="_blank"
           rel="noopener noreferrer"
-          className="p-2.5 rounded-xl text-slate-500 hover:text-blue-700 hover:bg-blue-50 dark:hover:bg-blue-950/40 transition-all"
+          className="p-2.5 rounded-xl text-slate-600 hover:text-sage-700 hover:bg-[#E5E8CE] transition-all"
           title="LinkedIn"
           aria-label="LinkedIn"
         >

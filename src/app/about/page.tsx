@@ -34,29 +34,29 @@ export default function AboutPage() {
       icon: Laptop,
       title: "Real Client Work, Never PPT Slides",
       desc: "In Digital Marketing, you run campaigns with actual client ad spend on Meta & Google Ads. In Web Dev, you push real code to GitHub and deploy live apps. Zero boring slide lectures.",
-      color: "text-cyan-500",
-      bgColor: "bg-cyan-50 dark:bg-cyan-950/60",
+      color: "text-sage-700",
+      bgColor: "bg-[#E5E8CE]",
     },
     {
       icon: Users2,
       title: "Micro-Batches of 10–15 Students",
       desc: "We refuse to pack 80–100 students into overcrowded lecture halls. Our batches are strictly capped at 10–15 seats, ensuring your mentor personally reviews your code every day.",
-      color: "text-blue-500",
-      bgColor: "bg-blue-50 dark:bg-blue-950/60",
+      color: "text-sage-700",
+      bgColor: "bg-[#E5E8CE]",
     },
     {
       icon: Award,
       title: "Dual Industry-Ready Certifications",
       desc: "Every graduate receives two verified credentials: an official EndowIT Course Completion Certificate and a 3-Month Practical Internship Certificate with live project deliverables.",
-      color: "text-amber-500",
-      bgColor: "bg-amber-50 dark:bg-amber-950/60",
+      color: "text-sage-700",
+      bgColor: "bg-[#E5E8CE]",
     },
     {
       icon: Briefcase,
       title: "Dedicated 1-on-1 Placement Support",
       desc: "From ATS-friendly resume rebuilding and LinkedIn portfolio optimization to mock technical screenings and salary negotiation, our mentors support you until you get placed.",
-      color: "text-emerald-500",
-      bgColor: "bg-emerald-50 dark:bg-emerald-950/60",
+      color: "text-sage-700",
+      bgColor: "bg-[#E5E8CE]",
     },
   ];
 
@@ -126,24 +126,24 @@ export default function AboutPage() {
 
   return (
     <ClientShell>
-      <div className="pt-24 pb-16 bg-slate-50 dark:bg-navy-950 text-slate-900 dark:text-white">
+      <div className="pt-24 pb-16 bg-[#E5E8CE] text-slate-900">
         
         {/* ================= HERO SECTION ================= */}
-        <div className="bg-gradient-to-b from-slate-100/90 via-blue-50/70 to-indigo-50/40 text-slate-900 py-14 sm:py-16 text-center border-b border-slate-200/90 relative overflow-hidden">
-          <div className="absolute top-0 right-1/4 w-96 h-96 bg-brand-200/20 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-cyan-200/20 rounded-full blur-3xl pointer-events-none" />
+        <div className="bg-gradient-to-b from-[#E5E8CE] via-[#ECEFD8] to-[#E5E8CE] text-slate-900 py-14 sm:py-16 text-center border-b border-sage-300 relative overflow-hidden">
+          <div className="absolute top-0 right-1/4 w-96 h-96 bg-[#789575]/20 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-sage-400/20 rounded-full blur-3xl pointer-events-none" />
 
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 relative z-10">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200 text-xs font-bold">
-              <Sparkles className="w-4 h-4 text-brand-600" />
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F6F7EE] text-sage-800 border border-sage-300 text-xs font-bold shadow-xs">
+              <Sparkles className="w-4 h-4 text-sage-600" />
               <span>100+ Trained Online · Chennai Practical Tech Lab Launch</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
-              About <span className="bg-gradient-to-r from-brand-700 via-blue-600 to-cyan-600 bg-clip-text text-transparent">EndowIT Academy</span> · Software Training Institute in Chennai
+              About <span className="bg-gradient-to-r from-[#344832] via-[#5B7758] to-[#789575] bg-clip-text text-transparent">EndowIT Academy</span> · Software Training Institute in Chennai
             </h1>
 
-            <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-sm sm:text-base text-slate-700 max-w-2xl mx-auto leading-relaxed">
               We started with a simple belief: genuine tech skills cannot be taught from boring slide decks. As a premier <strong>software training institute near you</strong> in Chennai, EndowIT Academy empowers students through 100% practical lab training, real client ad budgets, production SaaS code, and guaranteed practical internships.
             </p>
           </div>
@@ -151,22 +151,22 @@ export default function AboutPage() {
 
         {/* ================= KEY METRICS COUNTER ================= */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-6 sm:p-8 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-xl text-center">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 p-6 sm:p-8 rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-xl text-center">
             <div className="space-y-1">
-              <span className="text-2xl sm:text-3xl font-black text-brand-600 dark:text-brand-400">100+</span>
-              <span className="block text-xs font-semibold text-slate-500 dark:text-slate-400">Students Trained Online</span>
+              <span className="text-2xl sm:text-3xl font-black text-sage-700">100+</span>
+              <span className="block text-xs font-semibold text-slate-600">Students Trained Online</span>
             </div>
             <div className="space-y-1">
-              <span className="text-2xl sm:text-3xl font-black text-emerald-600 dark:text-emerald-400">3 Months</span>
-              <span className="block text-xs font-semibold text-slate-500 dark:text-slate-400">Fast-Track Duration</span>
+              <span className="text-2xl sm:text-3xl font-black text-sage-600">3 Months</span>
+              <span className="block text-xs font-semibold text-slate-600">Fast-Track Duration</span>
             </div>
             <div className="space-y-1">
-              <span className="text-2xl sm:text-3xl font-black text-amber-500">10–15</span>
-              <span className="block text-xs font-semibold text-slate-500 dark:text-slate-400">Max Students / Batch</span>
+              <span className="text-2xl sm:text-3xl font-black text-sage-700">10–15</span>
+              <span className="block text-xs font-semibold text-slate-600">Max Students / Batch</span>
             </div>
             <div className="space-y-1">
-              <span className="text-2xl sm:text-3xl font-black text-purple-600 dark:text-purple-400">100%</span>
-              <span className="block text-xs font-semibold text-slate-500 dark:text-slate-400">Practical Internship Included</span>
+              <span className="text-2xl sm:text-3xl font-black text-sage-600">100%</span>
+              <span className="block text-xs font-semibold text-slate-600">Practical Internship Included</span>
             </div>
           </div>
         </div>
@@ -176,36 +176,36 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             <div className="lg:col-span-7 space-y-4">
-              <span className="text-xs font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-950 px-3 py-1 rounded-full border border-brand-200 dark:border-brand-800">
+              <span className="text-xs font-bold uppercase tracking-wider text-sage-800 bg-[#F6F7EE] px-3 py-1 rounded-full border border-sage-300">
                 Our Story & Philosophy
               </span>
 
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 dark:text-white leading-tight">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 leading-tight">
                 Bridging The Gap Between Classroom Theory and Real Tech Jobs
               </h2>
 
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                 Over the past several years, conventional software institutes in Chennai have turned education into a factory: 80 to 100 students packed in a single room, trainers reading through outdated slides, and students leaving with a piece of paper but zero real-world confidence.
               </p>
 
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                 At <strong>EndowIT Academy</strong>, we do things differently. Having successfully mentored over 100+ students online across Tamil Nadu and beyond, we are launching our Chennai physical tech lab with a strict cap of <strong>10–15 students per batch</strong>.
               </p>
 
-              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                 Our Digital Marketing students don't just study SEO keywords; they run actual client ad campaigns with real budgets. Our Full Stack developers don't just build to-do list apps; they write clean, production-grade code, deploy to live cloud servers, and manage live databases.
               </p>
 
               <div className="pt-2 flex flex-wrap items-center gap-3">
                 <button
                   onClick={() => setIsModalOpen(true)}
-                  className="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs uppercase tracking-wider shadow-md transition-all"
+                  className="px-5 py-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white font-bold text-xs uppercase tracking-wider shadow-md transition-all"
                 >
                   Book A Free Demo Class
                 </button>
                 <Link
                   href="/certifications"
-                  className="px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-800 dark:text-slate-200 font-semibold text-xs transition-all"
+                  className="px-5 py-2.5 rounded-xl bg-[#FAFBF5] hover:bg-[#F6F7EE] text-slate-900 font-semibold text-xs border border-sage-300 transition-all"
                 >
                   Explore Our Dual Certifications →
                 </Link>
@@ -213,19 +213,19 @@ export default function AboutPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800">
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-sage-300">
                 <img
                   src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&auto=format&fit=crop&q=80"
                   alt="EndowIT Academy Practical Lab Chennai - Best Software Training Institute in Chennai"
                   className="w-full h-80 sm:h-96 object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent flex items-end p-6 text-white">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#1E2B1D]/90 via-[#1E2B1D]/25 to-transparent flex items-end p-6 text-white">
                   <div>
-                    <span className="text-[10px] uppercase font-bold text-cyan-400 tracking-wider">
+                    <span className="text-[10px] uppercase font-bold text-[#E5E8CE] tracking-wider">
                       Hands-On Learning Lab
                     </span>
                     <h4 className="text-lg font-bold">Chennai Physical Training Lab</h4>
-                    <p className="text-xs text-slate-300">
+                    <p className="text-xs text-[#E5E8CE]/90">
                       Workstations with developer tools, high-speed fiber internet & live mentorship.
                     </p>
                   </div>
@@ -239,13 +239,13 @@ export default function AboutPage() {
         {/* ================= 4 PRACTICAL PILLARS ================= */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-14">
           <div className="text-center max-w-3xl mx-auto space-y-2 mb-8">
-            <span className="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+            <span className="text-xs font-bold uppercase tracking-wider text-sage-700">
               The EndowIT Standard
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
               The 4 Practical Pillars of Our Training
             </h2>
-            <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+            <p className="text-xs sm:text-sm text-slate-600">
               How our 3-month methodology turns beginners into confident tech professionals.
             </p>
           </div>
@@ -256,15 +256,15 @@ export default function AboutPage() {
               return (
                 <div
                   key={idx}
-                  className="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-md space-y-3 hover:shadow-xl transition-all"
+                  className="p-6 rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-md space-y-3 hover:shadow-xl hover:border-[#789575] transition-all"
                 >
-                  <div className={`w-12 h-12 rounded-2xl ${p.bgColor} ${p.color} flex items-center justify-center`}>
+                  <div className={`w-12 h-12 rounded-2xl ${p.bgColor} border border-sage-300 ${p.color} flex items-center justify-center`}>
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                  <h3 className="text-base font-bold text-slate-900">
                     {p.title}
                   </h3>
-                  <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                  <p className="text-xs text-slate-600 leading-relaxed">
                     {p.desc}
                   </p>
                 </div>
@@ -275,15 +275,15 @@ export default function AboutPage() {
 
         {/* ================= WHO LEARNS AT ENDOWIT ================= */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-14">
-          <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-slate-100/90 via-blue-50/60 to-indigo-50/50 border border-slate-200/90 space-y-8 text-slate-900 shadow-sm">
+          <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-[#F6F7EE] via-[#ECEFD8] to-[#DCE2C3] border border-sage-300 space-y-8 text-slate-900 shadow-sm">
             <div className="max-w-3xl space-y-2">
-              <span className="text-xs font-bold text-brand-700 uppercase tracking-wider">
+              <span className="text-xs font-bold text-sage-700 uppercase tracking-wider">
                 Tailored Learning Paths
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
                 Who Learns at EndowIT Academy?
               </h2>
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                 Our small-batch structure allows mentors to adapt their teaching pace to your background and career goals:
               </p>
             </div>
@@ -294,10 +294,10 @@ export default function AboutPage() {
                 return (
                   <div
                     key={idx}
-                    className="p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm space-y-2.5"
+                    className="p-6 rounded-2xl bg-[#FAFBF5] border border-sage-300 shadow-sm space-y-2.5"
                   >
                     <div className="flex items-center gap-3">
-                      <div className="p-2 rounded-xl bg-brand-50 text-brand-600 border border-brand-200">
+                      <div className="p-2 rounded-xl bg-[#E5E8CE] text-sage-700 border border-sage-300">
                         <Icon className="w-5 h-5" />
                       </div>
                       <h3 className="text-base font-bold text-slate-900">{item.title}</h3>
@@ -315,13 +315,13 @@ export default function AboutPage() {
         {/* ================= 3-MONTH CURRICULUM TIMELINE ================= */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-14">
           <div className="text-center max-w-3xl mx-auto space-y-2 mb-8">
-            <span className="text-xs font-bold uppercase tracking-wider text-purple-600 dark:text-purple-400">
+            <span className="text-xs font-bold uppercase tracking-wider text-sage-700">
               Clear 3-Month Roadmap
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
               How Your 3 Months Are Structured
             </h2>
-            <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+            <p className="text-xs sm:text-sm text-slate-600">
               Every day has a purpose, from your first lab setup to your final placement interview.
             </p>
           </div>
@@ -330,22 +330,22 @@ export default function AboutPage() {
             {curriculumTimeline.map((step, idx) => (
               <div
                 key={idx}
-                className="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-md space-y-3 relative overflow-hidden"
+                className="p-6 rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-md space-y-3 relative overflow-hidden"
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-extrabold px-3 py-1 rounded-full bg-purple-50 dark:bg-purple-950 text-purple-600 dark:text-purple-400 border border-purple-200 dark:border-purple-800">
+                  <span className="text-xs font-extrabold px-3 py-1 rounded-full bg-[#E5E8CE] text-sage-800 border border-sage-300">
                     {step.month}
                   </span>
-                  <span className="text-2xl font-black text-slate-200 dark:text-slate-800">
+                  <span className="text-2xl font-black text-sage-300">
                     0{idx + 1}
                   </span>
                 </div>
 
-                <h3 className="text-base font-bold text-slate-900 dark:text-white">
+                <h3 className="text-base font-bold text-slate-900">
                   {step.title}
                 </h3>
 
-                <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                <p className="text-xs text-slate-600 leading-relaxed">
                   {step.desc}
                 </p>
               </div>
@@ -356,13 +356,13 @@ export default function AboutPage() {
         {/* ================= SEO FAQS ================= */}
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-14">
           <div className="text-center space-y-2 mb-8">
-            <span className="text-xs font-bold text-brand-600 uppercase tracking-wider">
+            <span className="text-xs font-bold text-sage-700 uppercase tracking-wider">
               Answers You Need
             </span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">
               Frequently Asked Questions About EndowIT
             </h2>
-            <p className="text-xs text-slate-500 dark:text-slate-400">
+            <p className="text-xs text-slate-600">
               Have questions about our training location, batch timings, or practical internships?
             </p>
           </div>
@@ -371,21 +371,21 @@ export default function AboutPage() {
             {aboutFaqs.map((faq, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm transition-all"
+                className="rounded-2xl bg-[#FAFBF5] border border-sage-300 overflow-hidden shadow-sm transition-all"
               >
                 <button
                   onClick={() => setOpenFaq(openFaq === idx ? null : idx)}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 dark:text-white hover:text-brand-600 transition-colors"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-bold text-slate-900 hover:text-sage-700 transition-colors"
                 >
                   <span className="text-sm">{faq.q}</span>
                   <ChevronDown
-                    className={`w-4 h-4 text-slate-400 shrink-0 transition-transform duration-200 ${
-                      openFaq === idx ? "rotate-180 text-brand-600" : ""
+                    className={`w-4 h-4 text-slate-500 shrink-0 transition-transform duration-200 ${
+                      openFaq === idx ? "rotate-180 text-sage-700" : ""
                     }`}
                   />
                 </button>
                 {openFaq === idx && (
-                  <div className="px-4 sm:px-5 pb-5 pt-1 text-xs text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800">
+                  <div className="px-4 sm:px-5 pb-5 pt-1 text-xs text-slate-700 leading-relaxed border-t border-sage-200 bg-[#E5E8CE]/35">
                     {faq.a}
                   </div>
                 )}
@@ -396,25 +396,25 @@ export default function AboutPage() {
 
         {/* ================= BOTTOM CTA ================= */}
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
-          <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-slate-100/90 via-blue-50/80 to-indigo-50/60 border border-slate-200/90 text-slate-900 text-center space-y-4 shadow-md">
-            <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
+          <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#465F44] via-[#5B7758] to-[#789575] border border-sage-600 text-white text-center space-y-4 shadow-xl">
+            <h3 className="text-xl sm:text-2xl font-bold">
               Want to Visit Our Training Lab or Attend a Demo?
             </h3>
-            <p className="text-xs sm:text-sm text-slate-600 max-w-xl mx-auto">
+            <p className="text-xs sm:text-sm text-[#E5E8CE] max-w-xl mx-auto">
               Call our admissions counselor or reserve your seat for the upcoming Monday batch. Strictly 10–15 seats per batch.
             </p>
             <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="px-6 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs uppercase tracking-wider shadow-md transition-all"
+                className="px-6 py-3 rounded-xl bg-[#E5E8CE] hover:bg-[#FAFBF4] text-[#212E20] font-bold text-xs uppercase tracking-wider shadow-md transition-all"
               >
                 Book Free Counseling & Demo
               </button>
               <a
                 href="tel:+916379427852"
-                className="px-6 py-3 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-xs border border-slate-300 transition-all flex items-center gap-2 shadow-sm"
+                className="px-6 py-3 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs border border-[#E5E8CE]/40 transition-all flex items-center gap-2 shadow-sm"
               >
-                <PhoneCall className="w-3.5 h-3.5 text-brand-600" />
+                <PhoneCall className="w-3.5 h-3.5 text-[#E5E8CE]" />
                 <span>+91 63794 27852</span>
               </a>
             </div>

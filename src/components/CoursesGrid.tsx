@@ -46,12 +46,12 @@ export default function CoursesGrid({
       <div className="w-full px-2 sm:px-4 lg:px-6">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-2.5">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-50 text-cyan-800 text-xs font-bold border border-cyan-200">
-            <BookOpen className="w-4 h-4 text-cyan-600" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#E5E8CE] text-sage-800 text-xs font-bold border border-sage-300">
+            <BookOpen className="w-4 h-4 text-sage-600" />
             <span>Job-Oriented Training Programs</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Best IT Courses with Placement · <span className="bg-gradient-to-r from-brand-700 via-blue-600 to-cyan-600 bg-clip-text text-transparent">3-Month Practical Tracks</span>
+            Best IT Courses with Placement · <span className="bg-gradient-to-r from-[#344832] via-[#5B7758] to-[#789575] bg-clip-text text-transparent">3-Month Practical Tracks</span>
           </h2>
           <p className="text-xs sm:text-sm text-slate-600">
             Small batches (10–15 students), real client projects with actual ad spend and production deployments, guaranteed practical internship, and dedicated interview preparation.
@@ -66,8 +66,8 @@ export default function CoursesGrid({
               onClick={() => setSelectedCategory(cat)}
               className={`px-4 py-2 rounded-full text-xs font-bold transition-all ${
                 selectedCategory === cat
-                  ? "bg-brand-600 text-white shadow-md shadow-brand-500/25 scale-105"
-                  : "bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200/80"
+                  ? "bg-sage-600 text-white shadow-md shadow-sage-900/15 scale-105"
+                  : "bg-[#FAFBF5] text-slate-800 hover:bg-[#E5E8CE] border border-sage-300"
               }`}
             >
               {cat}
@@ -80,22 +80,22 @@ export default function CoursesGrid({
           {filteredCourses.map((course) => (
             <div
               key={course.id}
-              className="group rounded-3xl bg-white border border-slate-200/90 shadow-md hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between overflow-hidden"
+              className="group rounded-3xl bg-[#FAFBF5] border border-sage-300 shadow-md hover:shadow-2xl hover:border-[#789575] hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between overflow-hidden"
             >
               {/* Card Header */}
               <div className="p-6 pb-3">
                 <div className="flex items-center justify-between gap-2 mb-3">
-                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-200">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#E5E8CE] text-sage-800 border border-sage-300">
                     {course.category}
                   </span>
-                  <span className="text-[11px] font-semibold text-slate-500 flex items-center gap-1.5">
-                    <Clock className="w-3.5 h-3.5 text-emerald-600" />
+                  <span className="text-[11px] font-semibold text-slate-600 flex items-center gap-1.5">
+                    <Clock className="w-3.5 h-3.5 text-sage-600" />
                     <span>3 Months</span>
                   </span>
                 </div>
 
                 <Link href={`/courses/${course.slug}`}>
-                  <h3 className="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors line-clamp-2">
+                  <h3 className="text-xl font-bold text-slate-900 group-hover:text-sage-700 transition-colors line-clamp-2">
                     {course.title}
                   </h3>
                 </Link>
@@ -106,17 +106,17 @@ export default function CoursesGrid({
 
                 {/* Practical Internship & Live Project Badge */}
                 <div className="mt-3.5 space-y-1.5">
-                  <div className="flex items-center gap-1.5 text-xs font-semibold text-emerald-800 bg-emerald-50 px-3 py-1.5 rounded-xl border border-emerald-200">
-                    <Award className="w-4 h-4 shrink-0 text-emerald-600" />
+                  <div className="flex items-center gap-1.5 text-xs font-semibold text-sage-800 bg-[#E5E8CE] px-3 py-1.5 rounded-xl border border-sage-300">
+                    <Award className="w-4 h-4 shrink-0 text-sage-600" />
                     <span>Includes Guaranteed Practical Internship</span>
                   </div>
-                  <div className="text-[11px] text-slate-600 px-1 font-medium">
+                  <div className="text-[11px] text-slate-700 px-1 font-medium">
                     ⚡ {course.liveProjectsCount}
                   </div>
                 </div>
 
                 {/* Duration & Info Block */}
-                <div className="mt-4 pt-3.5 border-t border-slate-100 flex items-center justify-between">
+                <div className="mt-4 pt-3.5 border-t border-sage-200 flex items-center justify-between">
                   {showPricing ? (
                     <div>
                       <span className="text-[10px] text-slate-500 block uppercase font-bold tracking-wider">
@@ -136,7 +136,7 @@ export default function CoursesGrid({
                       <span className="text-[10px] text-slate-500 block uppercase font-bold tracking-wider">
                         Batch Size:
                       </span>
-                      <span className="text-xs font-bold text-brand-700 flex items-center gap-1">
+                      <span className="text-xs font-bold text-sage-700 flex items-center gap-1">
                         Max 10-15 Seats
                       </span>
                     </div>
@@ -146,26 +146,26 @@ export default function CoursesGrid({
                     <span className="text-[10px] text-slate-500 block uppercase font-bold tracking-wider">
                       Duration:
                     </span>
-                    <span className="text-xs font-bold text-slate-700 flex items-center gap-1 justify-end">
-                      <Clock className="w-3.5 h-3.5 text-brand-600" />
+                    <span className="text-xs font-bold text-slate-800 flex items-center gap-1 justify-end">
+                      <Clock className="w-3.5 h-3.5 text-sage-600" />
                       {course.duration}
                     </span>
                   </div>
                 </div>
 
                 {/* Tools Covered preview */}
-                <div className="mt-4 pt-3 border-t border-slate-100">
+                <div className="mt-4 pt-3 border-t border-sage-200">
                   <div className="flex flex-wrap gap-1.5">
                     {course.tools.slice(0, 5).map((tool) => (
                       <span
                         key={tool}
-                        className="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 text-slate-700 border border-slate-200/60"
+                        className="px-2 py-0.5 rounded text-[11px] font-medium bg-[#E5E8CE]/75 text-slate-800 border border-sage-200"
                       >
                         {tool}
                       </span>
                     ))}
                     {course.tools.length > 5 && (
-                      <span className="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 text-slate-600 border border-slate-200/60">
+                      <span className="px-2 py-0.5 rounded text-[11px] font-medium bg-[#E5E8CE]/75 text-slate-700 border border-sage-200">
                         +{course.tools.length - 5}
                       </span>
                     )}
@@ -174,18 +174,18 @@ export default function CoursesGrid({
               </div>
 
               {/* Card Footer Actions */}
-              <div className="p-6 sm:p-7 pt-4 bg-slate-50 border-t border-slate-100 flex items-center gap-3">
+              <div className="p-6 sm:p-7 pt-4 bg-[#E5E8CE]/50 border-t border-sage-200 flex items-center gap-3">
                 <Link
                   href={`/courses/${course.slug}`}
-                  className="flex-1 py-2.5 px-3 rounded-xl border border-slate-300 hover:border-brand-600 text-slate-800 text-xs font-bold text-center transition-all hover:bg-white flex items-center justify-center gap-1.5 shadow-sm"
+                  className="flex-1 py-2.5 px-3 rounded-xl border border-sage-300 hover:border-sage-600 text-slate-900 text-xs font-bold text-center transition-all bg-[#FAFBF5] hover:bg-white flex items-center justify-center gap-1.5 shadow-sm"
                 >
-                  <BookOpen className="w-3.5 h-3.5 text-brand-600" />
+                  <BookOpen className="w-3.5 h-3.5 text-sage-600" />
                   <span>Syllabus</span>
                 </Link>
 
                 <button
                   onClick={() => onOpenDemoModal(course.title)}
-                  className="flex-1 py-2.5 px-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold text-center transition-all shadow-md shadow-brand-500/20 flex items-center justify-center gap-1.5 hover:scale-[1.02]"
+                  className="flex-1 py-2.5 px-3 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-bold text-center transition-all shadow-md shadow-sage-900/15 flex items-center justify-center gap-1.5 hover:scale-[1.02]"
                 >
                   <span>Book Demo</span>
                   <ArrowRight className="w-3.5 h-3.5" />
